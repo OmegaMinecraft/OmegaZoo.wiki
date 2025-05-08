@@ -10,9 +10,14 @@
 * /wiki - Gives the link to this wiki
 * /zawawiki - Gives the link to the Zawa:Evolved wiki
 * /rules - Shows the rules for our server
+* /tags - Shows which tags you have unlocked
+* /colors - Shows the colour codes for text
+* /pv [number] - Opens your player vault
+* /givepet [playername] - Transfers tamed mob to player
 * /ignore [playername] - Stops showing you the messages from that player
 * /msg [playername] - Sends a private message to the player
 * /r - Replies to the last /msg received
+* /mail send [playername] - Sends a mail to a player, useful if they are offline
 * /sethome [name] - Sets a Home location you can teleport to
 * /removehome [name] - Deletes that sethome
 * /home [name] - Teleports you to your sethome location
