@@ -1,0 +1,61 @@
+* /rpt - Randomly teleports you around the world
+* /sit - Makes you sit
+* /spawn - Warp to Spawn
+* /warp nether - Warp to the Nether
+* /warp end - Warp to the End
+* /warp sd - Warp to the Shopping District
+* /warp resource - Warp to the Resource World
+* /warp map - Warp to the Map World
+* /menu - Has more information about the server
+* /wiki - Gives the link to this wiki
+* /zawawiki - Gives the link to the Zawa:Evolved wiki
+* /rules - Shows the rules for our server
+* /ignore [playername] - Stops showing you the messages from that player
+* /msg [playername] - Sends a private message to the player
+* /r - Replies to the last /msg received
+* /sethome [name] - Sets a Home location you can teleport to
+* /removehome [name] - Deletes that sethome
+* /home [name] - Teleports you to your sethome location
+
+# Claiming
+* You can use a stick to hit the ground to see if it is claimed and by who.
+* /claim - Use this to claim, Then Right-click two opposite corners to form a square
+* /abandonclaim - Deletes the claim you are standing in
+* /abandonallclaims - Deletes all your claims
+* /claim expand [amount] [direction] - Example: /claim expand 5 North will expand the claim you're standing in 5 blocks North
+* /claim contract [amount] [direction] - Example: /claim contract 5 North will shrink the claim you're standing in 5 blocks from the North side
+* /trust [playername] [level] - Gives the player trust permissions in your current claim
+* /trustall [playername] [level] - Gives the player trust permissions in all your claims
+
+**Levels of Trust**
+* accessor - grants use of doors, buttons & levers
+* container - grants access to containers, crops, animals, etc
+* builder - grants ability to break and place blocks
+* manager - grants access to all of above, and claim settings
+
+* /untrust playername - Removes that players access to a claim
+* /untrustall playername - Removes that players access to all claims
+* /trustlist - Lists who has permissions for the claim you are stood in
+* /modesubdivision - Switches claiming mode to subdivide a claim
+* /modebasic - Switches claiming mode back to basic
+
+**Rank Commands**
+* /workbench - Opens a workbench
+* /clear - Clears your inventory
+* /dye - Dye leather items
+* /tptoggle - 
+* /ender - Opens your enderchest
+* /hat - Wear items on your head
+* /heads - Opens the Heads database (Decorative block heads)
+* /hdb search [item] - Searches the Head database for heads matching the [item]
+* /glow - Makes your glow
+* /anvil - Opens an anvil
+* /feed - Fills your hunger
+* /back - Takes you back to your last location
+* /nv - Enables Night Vision
+* /fly - Allows you to fly
+* /flyspeed 2 - Increases your flight spped
+* /repair (once every 12 hours) - Repairs the item you are holding
+* /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
+
+
