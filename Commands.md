@@ -44,7 +44,7 @@
 * /modesubdivision - Switches claiming mode to subdivide a claim
 * /modebasic - Switches claiming mode back to basic
 
-**Rank Commands**
+# Rank Commands
 * /workbench - Opens a workbench
 * /clear - Clears your inventory
 * /dye - Dye leather items
@@ -53,7 +53,8 @@
 * /hat - Wear items on your head
 * /heads - Opens the Heads database (Decorative block heads)
 * /hdb search [item] - Searches the Head database for heads matching the [item]
-* /glow - Makes your glow
+* /glow - Stand out by glowing
+* /itf toggle glow <colour> - Add a glow effect to an item in a frame
 * /anvil - Opens an anvil
 * /feed - Fills your hunger
 * /back - Takes you back to your last location
@@ -63,4 +64,21 @@
 * /repair (once every 12 hours) - Repairs the item you are holding
 * /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
 
+# Invisible Item Frames
+* Place item frame and add item to it, then look at frame
+* /itf toggle visibility - to make frame invisible. Do the same to make it visible again.
+* If you have multiple next to each other it can select the wrong one simply try looking at the block to the left or right of it to set it
+* Keeper rank and up have access to item Glow.'
+* /itf toggle glow <colour> - Add a glow effect to the item
 
+# Party Chat
+- /party create <party_name> - Creates party
+- /party invite <player_name> - Invites Player to the party
+- /party leave - to leave party 
+- /p <message> - Sends message in the party chat
+- /party chat [on/off] - toggle between public and party chat
+- /party delete <party_name> - Deletes the party
+- /party rank <player_name> <new rank> - Options are Member and Mod (Leader and Mods can invite and Kick members)
+- /party kick <player_name> - Removes player from party
+- /party delete <party_name> - Deletes the party
+- /party info - Lists info about the party
