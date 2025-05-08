@@ -68,8 +68,7 @@
 * Place item frame and add item to it, then look at frame
 * /itf toggle visibility - to make frame invisible. Do the same to make it visible again.
 * If you have multiple next to each other it can select the wrong one simply try looking at the block to the left or right of it to set it
-* Keeper rank and up have access to item Glow.'
-* /itf toggle glow <colour> - Add a glow effect to the item
+* Keeper rank and up have access to item Glow /itf toggle glow <colour>
 
 # Party Chat
 - /party create <party_name> - Creates party
