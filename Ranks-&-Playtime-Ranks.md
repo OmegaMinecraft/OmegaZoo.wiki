@@ -1,1 +1,147 @@
-* Ranks
+# Ranks
+
+**Citizen (Default)**
+* 250 Claimblocks
+* $500 in-game money
+* 300 Claimblocks per hour played
+* 1 Player Vault /pv
+* 5 Set Homes /sethome [name]
+* 10 Chest Shops
+* Ability to /sit
+* Access to /warp nether
+* Access to /warp end
+
+**Tamer $10**
+* 2000 Claimblocks
+* 310 Claimblocks per hour played
+* 1 Player Vault /pv
+* 10 Set Homes /sethome [name]
+* 15 Chest Shops
+* Ability to /sit
+* Access to /warp nether
+* Access to /warp end
+* Ability to write coloured text signs and books
+* Access to /workbench
+* Ability to /clear
+* Ability to /dye
+* Full Server Slot
+
+**Curator $25**
+* 5000 Claimblocks
+* 325 Claimblocks per hour played
+* 2 Player Vault /pv
+* 20 Set Homes /sethome [name]
+* 18 Chest Shops
+* Ability to /sit
+* Access to /warp nether
+* Access to /warp end
+* Ability to write coloured text signs and books
+* Access to /workbench
+* Ability to /clear
+* Ability to /dye
+* Ability to /tptoggle
+* Ability to /ender
+* Ability to /hat
+* Ability to /heads
+* Full Server Slot
+
+**Keeper $50**
+* 8000 Claimblocks
+* 350 Claimblocks per hour played
+* 3 Player Vault /pv
+* 40 Set Homes /sethome [name]
+* 20 Chest Shops
+* Ability to /sit
+* Access to /warp nether
+* Access to /warp end
+* Ability to write coloured text signs and books
+* Access to /workbench
+* Ability to /clear
+* Ability to /dye
+* Ability to /tptoggle
+* Ability to /ender
+* Ability to /hat
+* Ability to /heads
+* Ability to /glow
+* Ability to /anvil
+* Ability to /feed
+* Full Server Slot
+* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid]
+
+**Senior Keeper $80**
+* 12000 Claimblocks
+* 380 Claimblocks per hour played
+* 4 Player Vault /pv
+* 60 Set Homes /sethome [name]
+* 22 Chest Shops
+* Ability to /sit
+* Access to /warp nether
+* Access to /warp end
+* Ability to write coloured text signs and books
+* Access to /workbench
+* Ability to /clear
+* Ability to /dye
+* Ability to /tptoggle
+* Ability to /ender
+* Ability to /hat
+* Ability to /heads
+* Ability to /glow
+* Ability to /anvil
+* Ability to /feed
+* Ability to /back
+* Ability to /nv
+* Full Server Slot
+* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider]
+
+**Zoo Keeper $120**
+* 15000 Claimblocks
+* 420 Claimblocks per hour played
+* 5 Player Vault /pv
+* 80 Set Homes /sethome [name]
+* 25 Chest Shops
+* Ability to /sit
+* Access to /warp nether
+* Access to /warp end
+* Ability to write coloured text signs and books
+* Access to /workbench
+* Access to /clear
+* Access to /dye
+* Access to /tptoggle
+* Access to /ender
+* Access to /hat
+* Access to /heads
+* Access to /glow
+* Access to /anvil
+* Access to /feed
+* Access to /back
+* Access to /nv
+* Ability to /fly
+* Access to /flyspeed 2
+* Ability to /repair (once every 12 hours)
+* Full Server Slot
+* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
+
+# Playtime Ranks
+Receive $250 daily and $1500 for every 24 hours played
+
+**Supporter 7 days of Playtime**
+* 1000 Claimblocks
+* $5000 in-game money
+* 315 Claimblocks per hour played
+* 10 Set Homes /sethome [name]
+* 14 Chest Shops
+
+**Veteran 14 days of Playtime**
+* 5000 Claimblocks
+* $10000 in-game money
+* 330 Claimblocks per hour played
+* 20 Set Homes /sethome [name]
+* 18 Chest Shops
+
+**Legend 30 days of Playtime**
+* 7500 Claimblocks
+* $15000 in-game money
+* 360 Claimblocks per hour played
+* 30 Set Homes /sethome [name]
+* 20 Chest Shops
+* Ability to write coloured text signs and books
