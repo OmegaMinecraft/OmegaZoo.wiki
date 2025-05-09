@@ -38,6 +38,7 @@
 * builder - grants ability to break and place blocks
 * manager - grants access to all of above, and claim settings
 
+
 * /untrust playername - Removes that players access to a claim
 * /untrustall playername - Removes that players access to all claims
 * /trustlist - Lists who has permissions for the claim you are stood in
