@@ -80,3 +80,10 @@
 - /party kick <player_name> - Removes player from party
 - /party delete <party_name> - Deletes the party
 - /party info - Lists info about the party
+
+# Player Warps
+- /pwarp - Brings up a list of all the current Player Warps
+- /pwarp create [warpname] - Creates your Player Warp
+- /pwarp remove [warpname] - Deletes your Player Warp
+- /pwarp manage [warpname] - Shows additional options for your Player Warp
+- We have set up the following Categories for Player Warps: Player Zoos, Player Farms, Player Events/ Games and Other. 
