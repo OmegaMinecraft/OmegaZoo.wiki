@@ -128,7 +128,7 @@
 * Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
 
 # Playtime Ranks
-Receive $250 daily and $1500 for every 24 hours played
+Receive $250 daily when you join and $1500 for every 24 hours played
 
 **Supporter 7 days of Playtime**
 * 1000 Claimblocks
