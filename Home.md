@@ -4,4 +4,5 @@ You will need our modpack to play on the server which can be found on our [Websi
 
 The game requires a resource pack, you will be prompted to download it when you join so ensure you have 'Server Resource Packs: Enabled'.
 
-![](https://drive.google.com/uc?export=view&id=1nLShzefW-x4HW87SSOAA2yGOIJTj3fOu)
+![](https://drive.google.com/file/d/1nLShzefW-x4HW87SSOAA2yGOIJTj3fOu/view?usp=drive_link)
+
