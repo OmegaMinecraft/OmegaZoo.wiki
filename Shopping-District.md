@@ -1,5 +1,3 @@
-**Shopping District**
-
 We have a dedicated Shopping District set up for all players to use /warp sd You can also find the Server Shops here.
 All you need to do is find a vacant plot and claim it!
 
