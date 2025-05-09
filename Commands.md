@@ -1,3 +1,4 @@
+# General
 * /rpt - Randomly teleports you around the world
 * /sit - Makes you sit
 * /spawn - Warp to Spawn
@@ -18,9 +19,6 @@
 * /msg [playername] - Sends a private message to the player
 * /r - Replies to the last /msg received
 * /mail send [playername] - Sends a mail to a player, useful if they are offline
-* /sethome [name] - Sets a Home location you can teleport to
-* /removehome [name] - Deletes that sethome
-* /home [name] - Teleports you to your sethome location
 
 # Claiming
 * You can use a stick to hit the ground to see if it is claimed and by who.
@@ -62,6 +60,12 @@
 * /flyspeed 2 - Increases your flight spped
 * /repair (once every 12 hours) - Repairs the item you are holding
 * /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
+
+# Homes 
+* /sethome [name] - Sets a Home location you can teleport to
+* /homes - Lists your current Set Homes
+* /removehome [name] - Deletes that sethome
+* /home [name] - Teleports you to your sethome location
 
 # Invisible Item Frames
 * Place item frame and add item to it, then look at frame
