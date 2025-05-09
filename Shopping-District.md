@@ -17,4 +17,5 @@ The Shopping District is checked at the end of every month to ensure there are n
 * If you do not want to buy the item from players write 0 so /ecs 100 0 for example
 * Now click the chest then the redstone for Admin mode where you can add your stock
 * You can also add one line of text and add other admins to your shop in the settings
+
 **Netted or caged animals in the chest shops sometimes wipe the animal they are holding so we recommend you do not sell them in the chest shops**
