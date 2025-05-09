@@ -5,6 +5,7 @@
 * $500 in-game money
 * 300 Claimblocks per hour played
 * 1 Player Vault /pv
+* 1 Player Warp /pwarp create [warpname]
 * 5 Set Homes /sethome [name]
 * 10 Chest Shops
 * Ability to /sit
@@ -15,6 +16,7 @@
 * 2000 Claimblocks
 * 310 Claimblocks per hour played
 * 1 Player Vault /pv
+* 1 Player Warp /pwarp create [warpname]
 * 10 Set Homes /sethome [name]
 * 15 Chest Shops
 * Ability to /sit
@@ -30,6 +32,7 @@
 * 5000 Claimblocks
 * 325 Claimblocks per hour played
 * 2 Player Vault /pv
+* 1 Player Warp /pwarp create [warpname]
 * 20 Set Homes /sethome [name]
 * 18 Chest Shops
 * Ability to /sit
@@ -49,6 +52,7 @@
 * 8000 Claimblocks
 * 350 Claimblocks per hour played
 * 3 Player Vault /pv
+* 2 Player Warps /pwarp create [warpname]
 * 40 Set Homes /sethome [name]
 * 20 Chest Shops
 * Ability to /sit
@@ -72,6 +76,7 @@
 * 12000 Claimblocks
 * 380 Claimblocks per hour played
 * 4 Player Vault /pv
+* 2 Player Warps /pwarp create [warpname]
 * 60 Set Homes /sethome [name]
 * 22 Chest Shops
 * Ability to /sit
@@ -97,6 +102,7 @@
 * 15000 Claimblocks
 * 420 Claimblocks per hour played
 * 5 Player Vault /pv
+* 2 Player Warps /pwarp create [warpname]
 * 80 Set Homes /sethome [name]
 * 25 Chest Shops
 * Ability to /sit
@@ -141,6 +147,7 @@ Receive $250 daily and $1500 for every 24 hours played
 **Legend 30 days of Playtime**
 * 7500 Claimblocks
 * $15000 in-game money
+* 2 Player Warps /pwarp create [warpname]
 * 360 Claimblocks per hour played
 * 30 Set Homes /sethome [name]
 * 20 Chest Shops
