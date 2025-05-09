@@ -31,19 +31,17 @@
 * /claim contract [amount] [direction] - Example: /claim contract 5 North will shrink the claim you're standing in 5 blocks from the North side
 * /trust [playername] [level] - Gives the player trust permissions in your current claim
 * /trustall [playername] [level] - Gives the player trust permissions in all your claims
+- /untrust playername - Removes that players access to a claim
+- /untrustall playername - Removes that players access to all claims
+- /trustlist - Lists who has permissions for the claim you are stood in
+- /modesubdivision - Switches claiming mode to subdivide a claim
+- /modebasic - Switches claiming mode back to basic
 
 **Levels of Trust**
 * accessor - grants use of doors, buttons & levers
 * container - grants access to containers, crops, animals, etc
 * builder - grants ability to break and place blocks
 * manager - grants access to all of above, and claim settings
-
-
-- /untrust playername - Removes that players access to a claim
-- /untrustall playername - Removes that players access to all claims
-- /trustlist - Lists who has permissions for the claim you are stood in
-- /modesubdivision - Switches claiming mode to subdivide a claim
-- /modebasic - Switches claiming mode back to basic
 
 # Rank Commands
 * /workbench - Opens a workbench
