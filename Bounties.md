@@ -1,5 +1,3 @@
-# Bounties
-
 You will now find some Bounty Boards at Spawn. They contain different Bounties you can take and try and complete in the Time given.
 
 Once you have the items required simple head back to a Board and click it with the Bounty Note, you will automatically receive your rewards so remember to have some empty slots in your inventory!
