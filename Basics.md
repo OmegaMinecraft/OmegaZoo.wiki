@@ -4,14 +4,14 @@ On joining the server you will receive a Starter Kit, this is to help you get st
 
 We use the wonderful Zawa:Evolved mod, which adds a wide variety of animals to the world, some are passive, some get angry if you hit them and some are just wildly dangerous. For this reason, vanilla hostile mobs do not spawn in the overworld but can be obtained with spawners.
 
-#Dying
+# Dying
 This is a Survival server, you do not keep your inventory after death. Instead your head will be placed where you died (unless it was in lava) and contains all the items you had on you. You have 7 minutes to get back to your death location before the head despawns.
 Simply click the head to receive your items (Only the player that died can retrieve the items).
 
-#Lootr
+# Lootr
 We also use the popular mod Lootr. This ensures everyone has the opportunity to get the Loot from Villages, End Cities and Nether Structures. This is applied in the Resource World, The End and The Nether it is NOT applied to the main Overworld so players are able to destroy/ remove chests and claim.
 
-#Entity Wipe
+# Entity Wipe
 There is an entity Wipe every 20 minutes, this helps us manage mob amounts and reduce possible causes of lag. To ensure your mob is not wiped you will need to name tag it, you can purchase Name Tags from the Server Shop at the Shopping District /warp SD
 Warnings are given in the chat before an Entity Wipe happens.
 We have it enabled that all babies born are automatically named to stop them being wiped. You can rename them as usual with a Name Tag.
