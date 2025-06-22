@@ -26,5 +26,9 @@ Q: Why are there no modded Biomes in the End and Nether?
 A: Unfortunately Oh The Biomes We've Gone have removed their biomes for the End and Nether for 1.20.1. They do have plans to release a separate mod that will include them, as yet no date has been given to when this will be. Once it is released will test and hopefully get it added to the server.
 
 
+Q: Zombies spawned near my villagers? I thought hostile mobs were turned off?
+
+A: Even though we have hostile mob spawns blocked we are unable to stop the Minecraft 'Zombie Siege' mechanic, this happens very rarely but it is important you ensure your villagers are kept somewhere safe.
+
 
 
