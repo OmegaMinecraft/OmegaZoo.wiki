@@ -4,6 +4,7 @@ Claiming is an important part of our Server, even though Griefing and Stealing a
 
 As everyone starts off small with a plan to expand their Zoo we do ask that you try to not claim within 100 blocks of another player. We know this isn't always easy as you might not see another player has claimed. So if you do find someone has claimed too close to you we recommend you reach out as they might be happy to move or you might come to an agreement on expanding in opposite directions. Otherwise please reach out to a member of staff for help.
 
+**You can only claim in the Main Overworld.**
 You can use a stick to hit the ground to see if it is claimed and by who.
 - /claim - Use this to claim, Then Right-click two opposite corners to form a square
 - /abandonclaim - Deletes the claim you are standing in
