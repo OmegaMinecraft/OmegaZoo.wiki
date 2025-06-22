@@ -4,18 +4,27 @@ Q: Thirst, Hunger and Enrichment aren't working.
 
 A: Due to a little path finding issue with mobs we have these disabled to ensure your animals do not die from Thirst or Hunger. If the animals stats are low you can manually feed them/ use a bottle of water on them to top up the stats.
 
+
 Q: Can you add 'X' Animal?
 
-A: The answer is no, we do not make the Zawa:Evolved mod and have no say over what they add to their mod. We can confirm that they do plan to include all the animals that were in Zawa:Rebuilt plus a few more. They have pre-set rosters and we do not take requests.
+A: The answer is no, we do not make the Zawa:Evolved mod and have no say over what they add to their mod. We can confirm that they do plan to include all the animals that were in Zawa:Rebuilt plus a few more. They have pre-set rosters and they do not take requests.
+
 
 Q: Will you be adding all the Zawa addons?
 
 A: We will make every effort to test and try to add any of the Official addons, we won't consider any not supported by the Zawa Team.
 
+
 Q: Can you add other animal mods?
 
 A: The simple answer is no. We chose Zawa as we love their style and genuine love of animals and them wanting to include that in a mod. We are very fortunate to work closely with the Zawa Team and will continue to only use their mods when it comes to the animals we have on the server.
 We do have a couple of exceptions, as the Biomes mod we use did add a couple of mobs, but we use the mod for the biomes not the few mobs it adds.
+
+
+Q: Why are there no modded Biomes in the End and Nether?
+
+A: Unfortunately Oh The Biomes We've Gone have removed their biomes for the End and Nether for 1.20.1. They do have plans to release a separate mod that will include them, as yet no date has been given to when this will be. Once it is released will test and hopefully get it added to the server.
+
 
 
 
