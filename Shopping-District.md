@@ -3,15 +3,15 @@ All you need to do is find a vacant plot and claim it!
 
 * To ensure everyone has the opportunity to make a shop and sell items it is currently ONE plot per player.
 * Each plot is 20x20 in size.
-* Shops should not connect build wise, but a path or bridge is allowed.
+* Shops should not connect build wise, but a path or bridge is allowed between Shops.
 * As this is a communal area please be mindful and do not use excessive red stone or item frames etc that could cause lag.
 
-The Shopping District is checked at the end of every month to ensure there are no inactive shops, if a player has been inactive for 30+ days their shop will be offered to anyone who has manager permission on the claim (and doesn't have their own shop claim) or removed with the items being returned to them.
+The Shopping District is checked at the end of every month to ensure there are no inactive shops, if a player has been inactive for 30+ days their shop will be offered to anyone who has manager permission on the claim (and doesn't have their own shop claim) or removed with the items being returned to the owner.
 
 # Chest Shop set up
 * To set up your shop place a chest or a barrel and hold the item you would like to sell
 * Look at the chest and type /ecs create [Buy amount] [Sell amount]
-* Buy amount is how much you wish to sell that item for and sell is if you wish to buy the item
+* Buy amount is how much you wish to sell that item for and sell is if you wish to buy the item from other players
 * If you do not want to buy the item from players write 0 so /ecs 100 0 for example
 * Now click the chest then the redstone for Admin mode where you can add your stock
 * You can also add one line of text and add other admins to your shop in the settings
