@@ -2,7 +2,7 @@ FAQ
 
 Q: Thirst, Hunger and Enrichment aren't working.
 
-A: Due to a little path finding issue with mobs we have these disabled to ensure your animals do not die from Thirst or Hunger. If the animals stats are low you can manually feed them/ use a bottle of water on them to top up the stats.
+A: Due to a little path finding issue with mobs the Zawa team have currently disabled it in the current version of the mod.
 
 
 Q: Can you add 'X' Animal?
