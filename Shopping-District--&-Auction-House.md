@@ -21,11 +21,13 @@ The Shopping District is checked at the end of every month to ensure there are n
 Everyone can set up to 10 Chest Shops. Those with Ranks (inc playtime ranks) are able to set up a few more.
 
 # Auction House
-We know how important it is to be able to buy and sell your mobs so we have added an Auction House! You can sell or Auction your items for others to buy or bid on!
+We know how important it is to be able to buy and sell your mobs and not everyone wants to build a shop so we have added an Auction House! You can sell or Auction your items for others to buy or bid on!
 
-Each Auction or not sold item will expire after 24 hours. Be sure to collect them from your expired Auctions section as they still count towards your limit while in there.
-Netted mobs will only show the Animal name, not the Gender or Variant. Caged Animals will show all that information.
+Each Auction or not sold item will expire after 24 hours. Be sure to collect them from your expired Auctions section as they still count towards your limit while in there. If you cancel your Auction they will also be placed in here.
+
+Netted mobs will only show the Animal type, not the Gender or Variant so we recommend you use an anvil and name it, for Example, for a female Capybara Cashew Variant rename it: F Cashew. Caged Animals will show all this information.
 Everyone can sell up to 10 items. Those with Ranks (inc playtime ranks) are able to sell a few more.
 
-To start an Auction or Sell an item simply hold the item and type /ah auction
-Every Auction must be a minimum of $25, you can edit the amount on the screen that pops up.
+- To start an Auction or Sell an item simply hold the item and type **/ah auction**
+- Every Auction is a minimum of $25, you can edit the amount on the screen that pops up.
+- If you're selling a stack (no matter the size) it will allow others to buy as many as they like. Example: Selling 10 Cobblestone for $100, it will show $100 for 10 and/or $10 for 1.
