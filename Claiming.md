@@ -2,6 +2,8 @@ Claiming is an important part of our Server, even though Griefing and Stealing a
 
 As everyone starts off small with a plan to expand their Zoo we do ask that you try to not claim within 100 blocks of another player. We know this isn't always easy as you might not see another player has claimed. So if you do find someone has claimed too close to you we recommend you reach out as they might be happy to move or you might come to an agreement on expanding in opposite directions. Otherwise please reach out to a member of staff for help.
 
+You can see your total and remaining amount of claimblocks in the **/menu** in your player profile (Head).
+
 **You can only claim in the Main Overworld.**
 
 You can use a stick to hit the ground to see if it is claimed and by who.
@@ -23,4 +25,3 @@ You can use a stick to hit the ground to see if it is claimed and by who.
 - builder - grants ability to break and place blocks
 - manager - grants access to all of above, and claim settings
 
-You can see your total and remaining amount of claimblocks in the **/menu** in your player profile (Head).
