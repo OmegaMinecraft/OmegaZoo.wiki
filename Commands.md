@@ -1,12 +1,8 @@
 # General
-* /rpt - Randomly teleports you around the world
+* /rtp - Randomly teleports you around the world
 * /sit - Makes you sit
 * /spawn - Warp to Spawn
-* /warp nether - Warp to the Nether
-* /warp end - Warp to the End
-* /warp sd - Warp to the Shopping District
-* /warp resource - Warp to the Resource World
-* /warp map - Warp to the Map World
+* /ow or /owarp - Warps
 * /menu - Has more information about the server
 * /wiki - Gives the link to this wiki
 * /zawawiki - Gives the link to the Zawa:Evolved wiki
@@ -85,9 +81,6 @@
 - /party delete <party_name> - Deletes the party
 - /party info - Lists info about the party
 
-# Player Warps
-- /pwarp - Brings up a list of all the current Player Warps
-- /pwarp create [warpname] - Creates your Player Warp
-- /pwarp remove [warpname] - Deletes your Player Warp
-- /pwarp manage [warpname] - Shows additional options for your Player Warp
-- We have set up the following Categories for Player Warps: Player Zoos, Player Farms, Player Events/ Games and Other. 
+# Omega Warps
+- /ow - Brings up a list of all the current Player Warps
+- /ow create - Creates your Player Warp
