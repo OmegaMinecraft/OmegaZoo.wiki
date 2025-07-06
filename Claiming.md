@@ -22,3 +22,5 @@ You can use a stick to hit the ground to see if it is claimed and by who.
 - container - grants access to containers, crops, animals, etc
 - builder - grants ability to break and place blocks
 - manager - grants access to all of above, and claim settings
+
+You can see your total and remaining amount of claimblocks in the **/menu** in your player profile (Head).
