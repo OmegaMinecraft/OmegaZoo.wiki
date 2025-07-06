@@ -1,4 +1,4 @@
-All warps are now under one OmegaWarp command /ow or /owarp
+All warps are now under one OmegaWarp command **/ow** or **/owarp**
 Here you will find all Server and Player Made Warps.
 
 Everyone has access to create 1 Warp, with more being available will Playtime and Donator Ranks.
