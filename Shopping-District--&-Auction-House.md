@@ -24,6 +24,7 @@ Everyone can set up to 10 Chest Shops. Those with Ranks (inc playtime ranks) are
 We know how important it is to be able to buy and sell your mobs and not everyone wants to build a shop so we have added an Auction House! You can sell or Auction your items for others to buy or bid on!
 
 Everyone can have up to 10 Auction items for sale. Those with Ranks (inc playtime ranks) are able to sell a few more.
+
 Each Auction or not sold item will expire after 24 hours. Be sure to collect them from your expired Auctions section as they still count towards your limit while in there. If you cancel your Auction they will also be placed in here.
 
 Netted mobs will only show the Animal type, not the Gender or Variant so we recommend you use an anvil and name it, for Example, for a female Capybara Cashew Variant rename it: F Cashew. Caged Animals will show all this information.
