@@ -1,6 +1,6 @@
 **I can't connect to the server with the modpack (Possible error message: You are not logged into your Minecraft account.....)**
 
-Unfortunately we are aware of this issue and have not been able to find a fix for it, the only way to stop this is by disabling IPV6 in your Network Settings:
+Unfortunately we are aware of this issue and have not been able to find a fix for it, the only way to stop this is by disabling IPv6 in your Network Settings:
 - Search for Network Connections (can be found in Control Panel\Network and Internet\Network Connections)
 - Then right click your active connection and select properties
 - Then uncheck the box next to 'internet protocol version 6 (TCP/IPv6)'
