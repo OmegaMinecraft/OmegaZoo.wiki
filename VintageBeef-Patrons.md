@@ -7,6 +7,7 @@ For those of you that are also VintageBeefs Patrons we have a few little perks f
 * 2 Player Warps /pwarp create [warpname]
 * 18 Set Homes /sethome [name]
 * 18 Chest Shops
+* 18 Auction Slots
 * Ability to /sit
 * Access to /warp nether
 * Access to /warp end
