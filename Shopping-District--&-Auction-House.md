@@ -33,3 +33,10 @@ Netted mobs will only show the Animal type, not the Gender or Variant so we reco
 - To start an Auction or Sell an item simply hold the item and type **/ah auction**
 - Every Auction is a minimum of $25, you can edit the amount on the screen that pops up. You can also select if you wish to Sell or have players Bid on your item.
 - If you're selling a stack (no matter the size) it will allow others to buy as many as they like. Example: Selling 10 Cobblestone for $100, it will show $100 for 10 and/or $10 for 1.
+
+
+![Screenshot (592)](https://github.com/user-attachments/assets/ccc8bc6c-14d9-4b07-9ee2-1ded9454f179)
+
+![Screenshot (589)](https://github.com/user-attachments/assets/0a553c0e-ad02-4925-8113-e08a829730a3)
+
+
