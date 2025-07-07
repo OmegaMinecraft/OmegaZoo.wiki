@@ -8,9 +8,8 @@
 * 1 Player Warp /pwarp create [warpname]
 * 5 Set Homes /sethome [name]
 * 10 Chest Shops
+* 10 Auction Slots
 * Ability to /sit
-* Access to /warp nether
-* Access to /warp end
 
 **Tamer $10**
 * 2000 Claimblocks
@@ -19,9 +18,8 @@
 * 1 Player Warp /pwarp create [warpname]
 * 10 Set Homes /sethome [name]
 * 15 Chest Shops
+* 15 Auction Slots
 * Ability to /sit
-* Access to /warp nether
-* Access to /warp end
 * Ability to write coloured text signs and books
 * Access to /workbench
 * Ability to /clear
@@ -35,9 +33,8 @@
 * 1 Player Warp /pwarp create [warpname]
 * 20 Set Homes /sethome [name]
 * 18 Chest Shops
+* 18 Auction Slots
 * Ability to /sit
-* Access to /warp nether
-* Access to /warp end
 * Ability to write coloured text signs and books
 * Access to /workbench
 * Ability to /clear
@@ -55,9 +52,8 @@
 * 2 Player Warps /pwarp create [warpname]
 * 40 Set Homes /sethome [name]
 * 20 Chest Shops
+* 20 Auction Slots
 * Ability to /sit
-* Access to /warp nether
-* Access to /warp end
 * Ability to write coloured text signs and books
 * Access to /workbench
 * Ability to /clear
@@ -79,9 +75,8 @@
 * 2 Player Warps /pwarp create [warpname]
 * 60 Set Homes /sethome [name]
 * 22 Chest Shops
+* 22 Auction Slots
 * Ability to /sit
-* Access to /warp nether
-* Access to /warp end
 * Ability to write coloured text signs and books
 * Access to /workbench
 * Ability to /clear
@@ -105,9 +100,8 @@
 * 2 Player Warps /pwarp create [warpname]
 * 80 Set Homes /sethome [name]
 * 25 Chest Shops
+* 25 Auction Slots
 * Ability to /sit
-* Access to /warp nether
-* Access to /warp end
 * Ability to write coloured text signs and books
 * Access to /workbench
 * Access to /clear
@@ -136,6 +130,7 @@ Receive $250 daily when you join and $1500 for every 24 hours played
 * 315 Claimblocks per hour played
 * 10 Set Homes /sethome [name]
 * 14 Chest Shops
+* 14 Auction Slots
 
 **Veteran 14 days of Playtime**
 * 5000 Claimblocks
@@ -143,6 +138,7 @@ Receive $250 daily when you join and $1500 for every 24 hours played
 * 330 Claimblocks per hour played
 * 20 Set Homes /sethome [name]
 * 18 Chest Shops
+* 18 Auction Slots
 
 **Legend 30 days of Playtime**
 * 7500 Claimblocks
@@ -151,4 +147,5 @@ Receive $250 daily when you join and $1500 for every 24 hours played
 * 360 Claimblocks per hour played
 * 30 Set Homes /sethome [name]
 * 20 Chest Shops
+* 20 Auction Slots
 * Ability to write coloured text signs and books
