@@ -14,3 +14,7 @@ Everyone has access to create 1 Warp, with more being available will Playtime an
 - All Server Warps are under the Server Category. 
 - If you wish to edit/ remove your warp simply do **/ow** then click the **'All'** category then **'Your Warps'** and click the warp you wish to edit.
 - You can keep your warp free for all to use or add a charge (Max amount is set at $100).
+
+![Screenshot (590)](https://github.com/user-attachments/assets/c60e361b-b0b3-4dd2-a478-549ac3c57bc0)
+
+![Screenshot (591)](https://github.com/user-attachments/assets/fc47ca63-3d42-4b53-9c14-9a2a4fa8408c)
