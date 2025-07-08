@@ -8,7 +8,7 @@ Unfortunately we are aware of this issue and have not been able to find a fix fo
 This should have zero impact on anything else you do on your device so can remain unchecked.
 
 
-![Screenshot (586)](https://github.com/user-attachments/assets/069b33bc-3a68-43da-9aa2-00aa23662677)
+![Screenshot (586)](https://github.com/user-attachments/assets/7f54ccbe-a052-4fef-aff2-a6f99dfe495f)
 
 
 
