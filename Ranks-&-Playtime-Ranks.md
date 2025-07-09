@@ -5,7 +5,7 @@
 * $500 in-game money
 * 300 Claimblocks per hour played
 * 1 Player Vault /pv
-* 1 Player Warp /pwarp create [warpname]
+* 1 Omega Warp /pwarp create [warpname]
 * 5 Set Homes /sethome [name]
 * 10 Chest Shops
 * 10 Auction Slots
