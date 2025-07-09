@@ -43,3 +43,6 @@ By joining our Network you agree that you have read and understood the rules lis
 * Threatening to or actively doxing, DDOSing, harassing or blackmailing others, sharing personal information, or sending malicious links.
 * Please do not spam Beef or any content creator with requests/gifts or try to follow them around when they are on the server, they are most likely making a video and it would be a shame if they had to turn off chat just to play and record on the server.
 * Be respectful of the staff and their decisions. If you are asked to do something, please comply. Decisions made by the staff are considered Final.
+
+# Support
+You can find links to our Player Report and Appeals forms on our [website](https://www.omegaminecraft.com/support).
