@@ -5,7 +5,7 @@
 * $500 in-game money
 * 300 Claimblocks per hour played
 * 1 Player Vault /pv
-* 1 Omega Warp /pwarp create [warpname]
+* 1 Omega Warp /ow create [warpname]
 * 5 Set Homes /sethome [name]
 * 10 Chest Shops
 * 10 Auction Slots
@@ -15,7 +15,7 @@
 * 2000 Claimblocks
 * 310 Claimblocks per hour played
 * 1 Player Vault /pv
-* 1 Player Warp /pwarp create [warpname]
+* 1 Omega Warp /ow create [warpname]
 * 10 Set Homes /sethome [name]
 * 15 Chest Shops
 * 15 Auction Slots
@@ -30,7 +30,7 @@
 * 5000 Claimblocks
 * 325 Claimblocks per hour played
 * 2 Player Vault /pv
-* 1 Player Warp /pwarp create [warpname]
+* 1 Omega Warp /ow create [warpname]
 * 20 Set Homes /sethome [name]
 * 18 Chest Shops
 * 18 Auction Slots
@@ -49,7 +49,7 @@
 * 8000 Claimblocks
 * 350 Claimblocks per hour played
 * 3 Player Vault /pv
-* 2 Player Warps /pwarp create [warpname]
+* 2 Omega Warps /ow create [warpname]
 * 40 Set Homes /sethome [name]
 * 20 Chest Shops
 * 20 Auction Slots
@@ -66,13 +66,13 @@
 * Ability to /anvil
 * Ability to /feed
 * Full Server Slot
-* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid]
+* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, glow squid (must be placed Y level 30 or lower)]
 
 **Senior Keeper $80**
 * 12000 Claimblocks
 * 380 Claimblocks per hour played
 * 4 Player Vault /pv
-* 2 Player Warps /pwarp create [warpname]
+* 2 Omega Warps /ow create [warpname]
 * 60 Set Homes /sethome [name]
 * 22 Chest Shops
 * 22 Auction Slots
@@ -91,13 +91,13 @@
 * Ability to /back
 * Ability to /nv
 * Full Server Slot
-* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider]
+* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, glow squid (must be placed Y level 30 or lower), zombie, skeleton or spider]
 
 **Zoo Keeper $120**
 * 15000 Claimblocks
 * 420 Claimblocks per hour played
 * 5 Player Vault /pv
-* 2 Player Warps /pwarp create [warpname]
+* 2 Omega Warps /ow create [warpname]
 * 80 Set Homes /sethome [name]
 * 25 Chest Shops
 * 25 Auction Slots
@@ -119,7 +119,7 @@
 * Access to /flyspeed 2
 * Ability to /repair (once every 12 hours)
 * Full Server Slot
-* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
+* Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, glow squid (must be placed Y level 30 or lower), zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
 
 # Playtime Ranks
 Receive $250 daily when you join and $1500 for every 24 hours played
