@@ -10,6 +10,7 @@
 * 10 Chest Shops
 * 10 Auction Slots
 * Ability to /sit
+* Access to Omega Server Warps (SD, Resource, Map, Nether and End)
 
 **Tamer $10**
 * 2000 Claimblocks
