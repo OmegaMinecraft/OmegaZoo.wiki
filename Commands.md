@@ -2,8 +2,7 @@
 * /rtp - Randomly teleports you around the world
 * /sit - Makes you sit
 * /spawn - Warp to Spawn
-* /ow or /owarp - Warps
-* /menu - Has more information about the server
+* /menu - Has more information about the server, including how much money you have and how many claimblocks (hover over your player head).
 * /wiki - Gives the link to this wiki
 * /zawawiki - Gives the link to the Zawa:Evolved wiki
 * /rules - Shows the rules for our server
@@ -19,6 +18,7 @@
 # Claiming
 * You can use a stick to hit the ground to see if it is claimed and by who.
 * /claim - Use this to claim, Then Right-click two opposite corners to form a square
+* /claimslist - See all the claims you have
 * /abandonclaim - Deletes the claim you are standing in
 * /abandonallclaims - Deletes all your claims
 * /claim expand [amount] [direction] - Example: /claim expand 5 North will expand the claim you're standing in 5 blocks North
