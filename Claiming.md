@@ -4,7 +4,7 @@ As everyone starts off small with a plan to expand their Zoo we do ask that you 
 
 You can see your total and remaining amount of claimblocks in the **/menu** in your player profile (Head).
 
-**You can only claim in the Main Overworld.**
+**You can only claim in the Main Overworld (and a Map plot in the Map world)**
 
 You can use a stick to hit the ground to see if it is claimed and by who.
 - /claim - Use this to claim, Then Right-click two opposite corners to form a square
