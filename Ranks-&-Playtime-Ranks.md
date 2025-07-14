@@ -12,7 +12,7 @@
 * Ability to /sit
 * Access to Omega Server Warps (SD, Resource, Map, Nether and End)
 
-**Tamer $10**
+**Tamer**
 * 2000 Claimblocks
 * 310 Claimblocks per hour played
 * 1 Player Vault /pv
@@ -27,7 +27,7 @@
 * Ability to /dye
 * Full Server Slot
 
-**Curator $25**
+**Curator**
 * 5000 Claimblocks
 * 325 Claimblocks per hour played
 * 2 Player Vault /pv
@@ -46,7 +46,7 @@
 * Ability to /heads
 * Full Server Slot
 
-**Keeper $50**
+**Keeper**
 * 8000 Claimblocks
 * 350 Claimblocks per hour played
 * 3 Player Vault /pv
@@ -69,7 +69,7 @@
 * Full Server Slot
 * Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, glow squid (must be placed Y level 30 or lower)]
 
-**Senior Keeper $80**
+**Senior Keeper**
 * 12000 Claimblocks
 * 380 Claimblocks per hour played
 * 4 Player Vault /pv
@@ -94,7 +94,7 @@
 * Full Server Slot
 * Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, glow squid (must be placed Y level 30 or lower), zombie, skeleton or spider]
 
-**Zoo Keeper $120**
+**Zoo Keeper**
 * 15000 Claimblocks
 * 420 Claimblocks per hour played
 * 5 Player Vault /pv
@@ -123,7 +123,7 @@
 * Access to /spawner [chicken, cow, sheep, pig, horse, wolf, squid, glow squid (must be placed Y level 30 or lower), zombie, skeleton or spider, enderman, Cave Spider, magma_cube, creeper, Zombie_piglin]
 
 # Playtime Ranks
-Receive $250 daily when you join and $1500 for every 24 hours played
+Receive $50 for every you play and $1000 for every 24 hours played.
 
 **Supporter 7 days of Playtime**
 * 1000 Claimblocks
@@ -132,21 +132,25 @@ Receive $250 daily when you join and $1500 for every 24 hours played
 * 10 Set Homes /sethome [name]
 * 14 Chest Shops
 * 14 Auction Slots
+* 1 Animal and 1 Gear Crate Keys
 
 **Veteran 14 days of Playtime**
 * 5000 Claimblocks
 * $10000 in-game money
+* 2 Omega Warps in total
 * 330 Claimblocks per hour played
 * 20 Set Homes /sethome [name]
 * 18 Chest Shops
 * 18 Auction Slots
+* 2 Animal and 2 Gear Crate Keys
 
 **Legend 30 days of Playtime**
 * 7500 Claimblocks
 * $15000 in-game money
-* 2 Player Warps /pwarp create [warpname]
+* 3 Omega Warps in total
 * 360 Claimblocks per hour played
 * 30 Set Homes /sethome [name]
 * 20 Chest Shops
 * 20 Auction Slots
+* 3 Animal,3 Gear and 1 Omega Crate Keys
 * Ability to write coloured text signs and books
