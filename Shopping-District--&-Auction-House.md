@@ -1,5 +1,5 @@
 # Shopping District
-We have a dedicated Shopping District set up for all players to use /pwarp sd You can also find the Server Shops here.
+We have a dedicated Shopping District set up for all players to use /owarp sd You can also find the Server Shops here.
 All you need to do is find a vacant plot and claim it!
 
 * To ensure everyone has the opportunity to make a shop and sell items it is currently ONE plot per player.
