@@ -83,4 +83,4 @@
 
 # Omega Warps
 - /ow - Brings up a list of all the current Player Warps
-- /ow create - Creates your Player Warp
+- /ow create - Brings up the menu to create your Warp
