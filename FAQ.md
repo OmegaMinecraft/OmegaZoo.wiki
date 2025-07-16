@@ -12,7 +12,7 @@ A: The answer is no, we do not make the Zawa:Evolved mod and have no say over wh
 
 **Q: Will you be adding all the Zawa addons?**
 
-A: We will make every effort to test and try to add any of the Official addons, we won't consider any not supported by the Zawa Team.
+A: We will make every effort to test and try to add any of the Official addons, we won't consider any not supported by the Zawa Team. (As of time of opening only our own OmegaZoo, Lil Critters, Essentials and Wonders of the World have been updated to 1.20.1 and are included in our modpack) 
 
 
 **Q: Can you add other animal mods?**
