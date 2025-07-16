@@ -12,5 +12,5 @@ Everyone has access to create 1 Warp, with more being available will Playtime an
   - Farm: For all Player made Farms
   - Other: For everything else (it will default to this if one isn't added)
 - All Server Warps are under the Server Category. 
-- If you wish to edit/ remove your warp simply do **/ow** then click the **'All'** category then **'Your Warps'** and click the warp you wish to edit.
+- If you wish to edit/ remove your warp simply do **/ow** then click the **'All'** category then **'Your Warps'** and click the warp you wish to edit, you can also set an icon here for the warp.
 - You can keep your warp free for all to use or add a charge (Max amount is set at $100).
