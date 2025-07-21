@@ -14,13 +14,19 @@ To see a list of your Dead Chests **/dh list**
 We also use the popular mod Lootr. This ensures everyone has the opportunity to get the Loot from Villages, End Cities and Nether Structures. This is applied in the Resource World, The End and The Nether it is NOT applied to the main Overworld so players are able to destroy/ remove chests and claim.
 
 # Entity Wipe/ Mobs in Chunks
-There is an entity Wipe every 20 minutes, this helps us manage mob amounts and reduce possible causes of lag. To ensure your mob is not wiped you will need to name tag it, you can purchase Name Tags from the Server Shop at the Shopping District /warp SD
+There is an entity Wipe every 20 minutes, this helps us manage mob amounts and reduce possible causes of lag. To ensure your mob is not wiped you will need to name tag it, you can purchase Name Tags from the Server Shop at the Shopping District /ow SD
 
 Warnings are given in the chat before an Entity Wipe happens.
 We have it enabled that all Zawa mob babies born are automatically named to stop them being wiped. You can rename them as usual with a Name Tag.
 
 We do have it limited to a max of 30 mobs per chunk, so any mobs over that limit will vanish in the chunk. To check where the borders of a chunk are you can press F3 & G together and it will show the outlines.
 
-
+# Voting/ Crates
+You can vote for our server once a Day to receive 2 Vote Crate Keys, there's also a random chance to win a Lucky Reward! /vote
+There is also a Vote Party for every 40 Votes made which gives a few more rewards to those that voted.
+You can find our Crates at Spawn or /ow Crates
+We have 5 Crates: Gear, Animal, Omega, Vote and Tag
+This season you can use the Tag Crate to select a Tag you'd like, simply click on the Tag crate with a Tag Crate Key and select the Tag you would like! then use /tags to enable it.
+There is also an option to exchange your Tag Crate Key for $150.
 
 
