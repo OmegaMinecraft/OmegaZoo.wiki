@@ -41,7 +41,6 @@
 * /workbench - Opens a workbench
 * /clear - Clears your inventory
 * /dye - Dye leather items
-* /tptoggle - 
 * /ender - Opens your enderchest
 * /hat - Wear items on your head
 * /heads - Opens the Heads database (Decorative block heads)
