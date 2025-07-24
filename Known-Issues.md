@@ -26,7 +26,8 @@ This should have zero impact on anything else you do on your device so can remai
 
 - We experienced a bit of a fog white out during testing, this made seeing in the Nether and the End very difficult. To help with this we have added a 'NoFog' mod to the modpack. If you prefer to have the fog or if there are any issues with shaders or anything you can disable the mod in Curseforge by clicking the modpack then contents and click the button under active (picture is showing the old modpack and is just for showing how to disable a mod).
 
-<img width="1271" height="675" alt="Screenshot (649)" src="https://github.com/user-attachments/assets/b244fc1a-3843-48f2-a61e-42108eae5530" />
+<img width="650" height="345" alt="Screenshot (649)" src="https://github.com/user-attachments/assets/b43f5d70-d32d-4485-b6f2-72b2f20b8ea5" />
+
 
 
 
