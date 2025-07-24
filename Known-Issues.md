@@ -22,7 +22,7 @@ This should have zero impact on anything else you do on your device so can remai
     #EXPERIMENTAL: Enable the Forge block rendering pipeline - fixes the lighting of custom models.
     experimentalForgeLightPipelineEnabled = true
 
-
+- If untrusted player tries to break placed head it turns into a steve head but only for them (visual glitch) relog fixes it.
 
 
 
