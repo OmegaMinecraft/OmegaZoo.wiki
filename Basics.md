@@ -25,6 +25,7 @@ We do have it limited to a max of 30 mobs per chunk, so any mobs over that limit
 You can vote for our server once a Day to receive 2 Vote Crate Keys, there's also a random chance to win a Lucky Reward! /vote
 There is also a Vote Party for every 40 Votes made which gives a few more rewards to those that voted.
 You can find our Crates at Spawn or /ow Crates
+
 We have 5 Crates: Gear, Animal, Omega, Vote and Tag
 This season you can use the Tag Crate to select a Tag you'd like, simply click on the Tag crate with a Tag Crate Key and select the Tag you would like! then use /tags to enable it.
 There is also an option to exchange your Tag Crate Key for $150.
