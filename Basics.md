@@ -4,6 +4,7 @@ We use the wonderful Zawa:Evolved mod, which adds a wide variety of animals to t
 
 # Mobs/ Spawning
 In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will naturally spawn. The only exceptions to this are the Warden, hostile mobs that spawn within the Mansion, Pillagers at their Outpost (ONLY in Resource World) and the very rare 'Zombie Siege' vanilla mechanic.
+All Nether and End mobs will spawn in as normal.
 
 # Dying
 This is a Survival server, you do not keep your inventory after death. Instead your head will be placed where you died (unless it was in lava) and contains all the items you had on you. You have 7 minutes to get back to your death location before the head despawns.
