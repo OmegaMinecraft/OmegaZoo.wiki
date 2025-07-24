@@ -4,7 +4,8 @@ We use the wonderful Zawa:Evolved mod, which adds a wide variety of animals to t
 
 # Mobs/ Spawning
 In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will naturally spawn. The only exceptions to this are the Warden, hostile mobs that spawn within the Mansion, Pillagers at their Outpost (ONLY in Resource World) and the very rare 'Zombie Siege' vanilla mechanic.
-All Nether and End mobs will spawn in as normal.
+
+**All Nether and End mobs will spawn in as normal.**
 
 # Spawners
 Spawners will only work inside of a claim. Some Donator ranks have the ability to change the spawner mob by shift right clicking or by using the command. Spawn eggs do not work with the spawners.
