@@ -17,8 +17,7 @@ This should have zero impact on anything else you do on your device so can remai
 
 - A couple of item recipes aren't working in Zawa Essentials, has been reported to dev.
 
-- For those that add the mods manually you may notice a visual glitch with certain models (shadows on them) to fix:
-Go to the forge-client.toml and make this setting true instead of false.
+- For those that add the mods manually you may notice a visual glitch with certain models (shadows on them) to fix go to your forge-client.toml and make this setting true instead of false.
 
     #EXPERIMENTAL: Enable the Forge block rendering pipeline - fixes the lighting of custom models.
     experimentalForgeLightPipelineEnabled = true
