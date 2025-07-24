@@ -8,7 +8,8 @@ In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will
 **All Nether and End mobs will spawn in as normal.**
 
 # Spawners
-Spawners will only work inside of a claim. Some Donator ranks have the ability to change the spawner mob by shift right clicking or by using the command. Spawn eggs do not work with the spawners.
+Spawners will only work inside of a claim (except for the nether, they work as normal there). 
+Some Donator ranks have the ability to change the spawner mob by shift right clicking or by using the command. Spawn eggs do not work with the spawners.
 
 # Dying
 This is a Survival server, you do not keep your inventory after death. Instead your head will be placed where you died (unless it was in lava) and contains all the items you had on you. You have 7 minutes to get back to your death location before the head despawns.
