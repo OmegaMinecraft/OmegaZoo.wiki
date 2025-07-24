@@ -11,6 +11,19 @@ This should have zero impact on anything else you do on your device so can remai
 ![Screenshot (586)](https://github.com/user-attachments/assets/7f54ccbe-a052-4fef-aff2-a6f99dfe495f)
 
 
+/sit sometimes places the player a few pixels too low.
+
+Editing Signs - Unable to edit signs that have used the colour codes, needs to be broken and placed again.
+
+A couple of item recipes aren't working in Zawa Essentials, has been reported to dev.
+
+For those that add the mods manually you may notice a visual glitch with certain models (shadows on them) to fix:
+Go to the forge-client.toml and make this setting true instead of false.
+
+    #EXPERIMENTAL: Enable the Forge block rendering pipeline - fixes the lighting of custom models.
+    experimentalForgeLightPipelineEnabled = true
+
+
 
 
 
