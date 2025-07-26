@@ -1,7 +1,9 @@
-You will now find some Bounty Boards at Spawn. They contain different Bounties you can take and try and complete in the Time given.
+Bounty Boards are now available at Spawn! (/ow Bounties)
 
-Once you have the items required simple head back to a Board and click it with the Bounty Note, you will automatically receive your rewards so remember to have some empty slots in your inventory!
+These boards offer a variety of Bounties you can take and complete within a set time limit.
 
-Some Bounties will give different rewards along with Omega Coins which can be used to claim rewards at the Rewards Store at Spawn.
+To complete a Bounty, gather the required items and then return to any Bounty Board. Simply right-click the board while holding your Bounty Note to claim your rewards automatically. Make sure you have some free inventory space before doing this!
 
-Once the aloted time on a Bounty runs out the Bounty will expire and can be thrown away.
+Bounties and rewards come in tiers. The more Bounties you complete, the better your rewards become. Early rewards include useful starter items, while higher tiers can earn you rare treasures like Ancient Debris and Omega Coins. (You can use Omega Coins to claim rewards via the /Rewards command.)
+
+If you don’t finish a Bounty before the time runs out, it will expire and can be discarded.
