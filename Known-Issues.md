@@ -20,7 +20,7 @@ This should have zero impact on anything else you do on your device so can remai
 
 ![Screenshot (586)](https://github.com/user-attachments/assets/7f54ccbe-a052-4fef-aff2-a6f99dfe495f)
 
-
+**Other Known Issues**
 - /sit sometimes places the player a few pixels too low.
 
 - Editing Signs - Unable to edit signs that have used the colour codes, needs to be broken and placed again.
