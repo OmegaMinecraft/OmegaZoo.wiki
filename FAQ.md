@@ -30,5 +30,10 @@ A: Unfortunately Oh The Biomes We've Gone have removed their biomes for the End 
 
 A: Even though we have hostile mob spawns blocked in the Overworld and Resource world we are unable to stop the Minecraft 'Zombie Siege' mechanic, this happens very rarely but it is important you ensure your villagers are kept somewhere safe.
 
+**Q:I'm not keen on the Sounds mod, can I disable it?**
+
+A: Yes, you can disable/ remove the following client side only mods: NoFog, Sound Physics Remastered, Ambient Environment, EntityCulling, NotEnoughAnimations and Presence Footsteps.
+To disable in curseforge click the modpack then contents and click the button under active (so the mod is greyed out).
+
 
 
