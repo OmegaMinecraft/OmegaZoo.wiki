@@ -3,7 +3,7 @@ On joining the server you will receive a Starter Kit, this is to help you get st
 We use the wonderful Zawa:Evolved mod, which adds a wide variety of animals to the world, some are passive, some get angry if you hit them and some are just wildly dangerous. For this reason, vanilla hostile mobs do not spawn in the Overworld but can be obtained with spawners.
 
 # Mobs/ Spawning
-In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will naturally spawn. The only exceptions to this are the Warden, hostile mobs that spawn within the Mansion, Pillagers at their Outpost (ONLY in Resource World) and the very rare 'Zombie Siege' vanilla mechanic.
+In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will naturally spawn. The only exceptions to this are the Warden, hostile mobs that spawn within the Mansion, one time Elder Guardians at Ocean Monuments, Pillagers at their Outpost (ONLY in Resource World) and the very rare 'Zombie Siege' vanilla mechanic.
 
 **All Nether and End mobs will spawn in as normal.**
 
