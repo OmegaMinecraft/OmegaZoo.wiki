@@ -8,4 +8,3 @@ Bounties and rewards come in tiers. The more Bounties you complete, the better y
 
 If you don’t finish a Bounty before the time runs out, it will expire and can be discarded.
 
-<img width="850" height="516" alt="Screenshot (675)" src="https://github.com/user-attachments/assets/fa5cb48d-1bc0-4b3b-8d76-e23ddda19e66" />
