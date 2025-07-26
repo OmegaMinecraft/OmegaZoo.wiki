@@ -10,15 +10,11 @@ Unfortunately we are aware of this issue, if you are using our Modpack please do
 
 
 **For those that add the mods manually you will need to do this.**
-- Enter this in that section currently the only way to stop this is by disabling IPv6 in your Network Settings:
-- Search for Network Connections (can be found in Control Panel\Network and Internet\Network Connections)
-- Then right click your active connection and select properties
-- Then uncheck the box next to 'internet protocol version 6 (TCP/IPv6)'
+- Just click the "more options" drop down when creating or editing the the installation/profile.
+- Then add the following as shown in the picture **-Djava.net.preferIPv4Stack=true**
 
-This should have zero impact on anything else you do on your device so can remain unchecked.
+<img width="576" height="686" alt="image" src="https://github.com/user-attachments/assets/fdca4e2d-6c43-45f7-9f8a-811d148e9bee" />
 
-
-![Screenshot (586)](https://github.com/user-attachments/assets/7f54ccbe-a052-4fef-aff2-a6f99dfe495f)
 
 **Other Known Issues**
 - /sit sometimes places the player a few pixels too low.
