@@ -29,6 +29,7 @@ Unfortunately we are aware of this issue, if you are using our Modpack please do
     experimentalForgeLightPipelineEnabled = true
 
 - If untrusted player tries to break placed head it turns into a steve head but only for them (visual glitch) relog fixes it.
+- /menu doesn't work in Resource and Nether as claims are disabled (it links to it to show your claimblocks).
 
 - We experienced a bit of a fog white out during testing, this made seeing in the Nether and the End very difficult. To help with this we have added a 'NoFog' mod to the modpack. If you prefer to have the fog or if there are any issues with shaders or anything you can disable the mod in Curseforge by clicking the modpack then contents and click the button under active _(picture is showing the old modpack and is just for showing how to disable a mod)_.
 
