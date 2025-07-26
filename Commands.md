@@ -1,11 +1,11 @@
 # General
-* /rtp - Randomly teleports you around the world
+* /rtp - Randomly teleports you around the world (1 minute cooldown after use)
 * /sit - Makes you sit
 * /spawn - Warp to Spawn
 * /menu - Has more information about the server, including how much money you have and how many claimblocks (hover over your player head).
 * /wiki - Gives the link to this wiki
 * /zawawiki - Gives the link to the Zawa:Evolved wiki
-* /rules - Shows the rules for our server
+* /rules - Gives a link to our rules
 * /tags - Shows which tags you have unlocked
 * /colors - Shows the colour codes for text
 * /pv [number] - Opens your player vault
@@ -14,6 +14,7 @@
 * /msg [playername] - Sends a private message to the player
 * /r - Replies to the last /msg received
 * /mail send [playername] - Sends a mail to a player, useful if they are offline
+* /trapped - If you somehow get stuck in someones claim this with tp you out
 
 # Claiming
 * You can use a stick to hit the ground to see if it is claimed and by who.
