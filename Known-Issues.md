@@ -1,4 +1,4 @@
-**I can't connect to the server with the modpack (Possible error message: You are not logged into your Minecraft account.....)**
+**I can't connect to the Hub with the modpack (Possible error message: You are not logged into your Minecraft account.....)**
 
 Unfortunately we are aware of this issue, if you are using our Modpack please do the following:
 - Once the modpack is installed click the 3 dots next to the 'play' button.
