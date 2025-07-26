@@ -1,6 +1,14 @@
 **I can't connect to the server with the modpack (Possible error message: You are not logged into your Minecraft account.....)**
 
-Unfortunately we are aware of this issue and have not been able to find a fix for it, currently the only way to stop this is by disabling IPv6 in your Network Settings:
+Unfortunately we are aware of this issue, if you are using our Modpack please do the following:
+- Once the modpack is installed click the 3 dots next to the 'play' button.
+- Then select 'Profile Options' and scroll down to 'Additional Arguments' and enter this in that section -Djava.net.preferIPv4Stack=true
+- Click Done then you should be good to Play!
+<img width="463" height="548" alt="Screenshot (657)" src="https://github.com/user-attachments/assets/8938d719-85a3-43a7-a274-bafc79aba491" />
+
+
+**For those that add the mods manually you will need to do this.**
+- Enter this in that section currently the only way to stop this is by disabling IPv6 in your Network Settings:
 - Search for Network Connections (can be found in Control Panel\Network and Internet\Network Connections)
 - Then right click your active connection and select properties
 - Then uncheck the box next to 'internet protocol version 6 (TCP/IPv6)'
