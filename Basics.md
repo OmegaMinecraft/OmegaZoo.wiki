@@ -23,12 +23,12 @@ We also use the popular mod Lootr. This ensures everyone has the opportunity to 
 There is an entity Wipe every 20 minutes, this helps us manage mob amounts and reduce possible causes of lag. To ensure your mob is not wiped you will need to name tag it, you can purchase Name Tags from the Server Shop at the Shopping District /ow SD
 
 Warnings are given in the chat before an Entity Wipe happens.
-We have it enabled that all Zawa mob babies born are automatically named to stop them being wiped. You can rename them as usual with a Name Tag.
+We have it enabled that all Zawa mob babies from breeding are automatically named to stop them being wiped. You can rename them as usual with a Name Tag.
 
 We do have it limited to a max of 30 mobs per chunk, so any mobs over that limit will vanish in the chunk. To check where the borders of a chunk are you can press F3 & G together and it will show the outlines.
 
 # Voting/ Crates
-You can vote for our server once a Day to receive 2 Vote Crate Keys, there's also a random chance to win a Lucky Reward! /vote
+You can vote for our server once a Day to receive 2 Vote Crate Keys and $100, there's also a random chance to win a Lucky Reward! /vote
 There is also a Vote Party for every 40 Votes made which gives a few more rewards to those that voted.
 You can find our Crates at Spawn or /ow Crates
 
