@@ -39,6 +39,23 @@ Unfortunately we are aware of this issue, if you are using our Modpack please do
 
 <img width="650" height="345" alt="Screenshot (649)" src="https://github.com/user-attachments/assets/b43f5d70-d32d-4485-b6f2-72b2f20b8ea5" />
 
+# **NETTED MOB DATA ISSUE**
+
+We have identified the cause of the issue where netted mobs occasionally lose their data. Unfortunately, this is due to a bug in the server software we are required to use. The developers have been informed, but there is currently no timeline for a fix.
+
+In the meantime, please take extra caution when handling nets and potentially other items (although we have not yet received reports of issues with other items):
+- Use shift-click whenever possible to reduce the risk of data loss.
+- Capture Cages will soon be available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
+
+If you choose to use a net going forward:
+- Take a screenshot of the mob details (the information shown when you hover over the net: variant, gender, etc.).
+- Keep this screenshot, as it will be required for Staff to replace the mob if its data is wiped.
+- Report the issue to Staff, who will collect the “broken” net and provide a replacement mob.
+
+We apologize for the inconvenience and appreciate your patience while we await an official fix from the developers.
+
+Thank you for your understanding.
+
 
 
 
