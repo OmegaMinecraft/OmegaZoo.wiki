@@ -18,7 +18,8 @@ By joining our Network you agree that you have read and understood the rules lis
 - No inappropriate usernames, nicknames, skins, signs, item names, pet names or builds.
 - Scamming of any kind is not allowed — including renaming items to deceive others.
 - Player trapping or killing is not allowed. (Note: PvP is only allowed on the Ablockalypse and Mini Games servers.)
-- Griefing or stealing is not allowed on our Zoo Server (this includes unclaimed builds, abandoned claims etc).
+- Griefing or stealing is not allowed on our Zoo Server (this includes unclaimed builds, abandoned claims, etc). Staff will only roll back grief or replace stolen items in claimed areas.
+Please make sure to claim your land to keep your builds and items safe
 - No duping/ exploiting of bugs or glitches. Please report any bugs and glitches to a member of staff.
 - AFK builds are not permitted on our server (AFK pool/track/fish farm etc), you may not use any software or physical objects to avoid the AFK kick. Those with the AFK perk are not permitted to AFK at another base/ farm with the intention of helping gain items (this includes mobs from breeding) or profit.
 - Auto farms are allowed but please ensure they are no bigger than 16x16 (one chunk) and have an on/off switch, if they or any player build does cause lag you will be asked to change or remove it (or staff will remove it).
