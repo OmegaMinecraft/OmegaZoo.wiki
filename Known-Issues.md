@@ -11,7 +11,7 @@ Unfortunately we are aware of this issue, if you are using our Modpack please do
 
 **For those that add the mods manually you will need to do this.**
 - Just click the "more options" drop down when creating or editing the the installation/profile.
-- Then add the following as shown in the picture **-Djava.net.preferIPv4Stack=true**
+- Then add the following as shown in the picture **-Djava.net.preferIPv4Stack=true** (must include the - at the start)
 
 <img width="576" height="686" alt="image" src="https://github.com/user-attachments/assets/fdca4e2d-6c43-45f7-9f8a-811d148e9bee" />
 
