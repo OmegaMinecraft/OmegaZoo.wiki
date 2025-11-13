@@ -21,8 +21,6 @@ Unfortunately we are aware of this issue, if you are using our Modpack please do
 
 - Editing Signs - Unable to edit signs that have used the colour codes, needs to be broken and placed again.
 
-- A couple of item recipes aren't working in Zawa Essentials, has been reported to dev.
-
 - For those that add the mods manually you may notice a visual glitch with certain models (shadows on them) to fix go to your forge-client.toml and make this setting true instead of false.
 
     #EXPERIMENTAL: Enable the Forge block rendering pipeline - fixes the lighting of custom models.
@@ -30,9 +28,6 @@ Unfortunately we are aware of this issue, if you are using our Modpack please do
 
 - If untrusted player tries to break placed head it turns into a steve head but only for them (visual glitch) relog fixes it.
 - /menu doesn't work in Resource and Nether as claims are disabled (it links to it to show your claimblocks).
-- Chest shops are currently disabled due to a issue that caused the server to crash. We wil try to fix or we may need to replace.
-- Vote Party is currently not working, working on it. Voting still works.
-
 - We experienced a bit of a fog white out during testing, this made seeing in the Nether and the End very difficult. To help with this we have added a 'NoFog' mod to the modpack. If you prefer to have the fog or if there are any issues with shaders or anything you can disable the mod in Curseforge by clicking the modpack then contents and click the button under active _(picture is showing the old modpack and is just for showing how to disable a mod)_.
 
 **This can only be done for client side only mods.(i.e: NoFog, Sound Physics Remastered, Ambient Environment, EntityCulling, NotEnoughAnimations, Presence Footsteps**
