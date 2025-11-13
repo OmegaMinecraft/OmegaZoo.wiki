@@ -10,7 +10,6 @@ All you need to do is find a vacant plot and claim it!
 The Shopping District is checked at the end of every month to ensure there are no inactive shops, if a player has been inactive for 30+ days their shop will be offered to anyone who has manager permission on the claim (and doesn't have their own shop claim) or removed with the items being returned to the owner.
 
 # Chest Shop set up
-UNFORTUNATELY WE HAVE HAD TO DISABLE CHEST SHOPS FOR THE TIME BEING DUE TO A SERVER CRASHING ISSUE WITH IT
 * To set up your shop place a chest or a barrel and hold the item you would like to sell
 * Look at the chest and type /ecs create [Buy amount] [Sell amount]
 * Buy amount is how much you wish to sell that item for and sell is if you wish to buy the item from other players
