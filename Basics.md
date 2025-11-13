@@ -7,6 +7,8 @@ In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will
 
 **All Nether and End mobs will spawn in as normal.**
 
+We have made a spreadsheet to include all the animals, pulling from the Mod Wiki's. [Animal List](https://docs.google.com/spreadsheets/d/1F3Ye2gh-QyPDlsllOtMzBlXTNu8mv-O2lFEQwEOjesQ/edit?usp=sharing)
+
 # Spawners
 Spawners will only work inside of a claim (except for the nether, they work as normal there). 
 Some Donator ranks have the ability to change the spawner mob by shift right clicking or by using the command. Spawn eggs do not work with the spawners.
