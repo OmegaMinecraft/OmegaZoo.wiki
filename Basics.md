@@ -128,7 +128,7 @@ Every 40 votes, a Vote Party triggers, rewarding everyone who voted during the c
 
 Find all crates at Spawn or with /ow Crates.
 
-Available Crates
+# Available Crates
 
 - Gear Crate
 
@@ -140,7 +140,7 @@ Available Crates
 
 - Tag Crate
 
-**Tag Crate Details**
+# Tag Crate Details
 
 - Right-click the Tag Crate with a Tag Crate Key
 
