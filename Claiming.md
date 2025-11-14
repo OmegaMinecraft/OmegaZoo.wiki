@@ -78,7 +78,7 @@ Example: `/claim expand 5 North` Expands the claim 5 blocks to the North.
 
 `/modesubdivision` Allows you to create subdivisions inside a claim
 
-'/modebasic' Returns to normal claiming mode
+`/modebasic` Returns to normal claiming mode
 
 ## 🤝 Trust Levels
 
