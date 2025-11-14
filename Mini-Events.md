@@ -2,7 +2,7 @@
 
 Every weekend there are automatic Mini Events that pop up in chat every 30 minutes.
 
-The winner (the quickest to answer or complete the task) will receive money and sometimes an Omega Coin, which can be exchanged for prizes in the Rewards Shop using \rewards.
+The winner (the quickest to answer or complete the task) will receive money and sometimes an Omega Coin, which can be exchanged for prizes in the Rewards Shop using `/rewards`
 
 ## 🗓 Event Schedule🗓 Event Schedule
 
