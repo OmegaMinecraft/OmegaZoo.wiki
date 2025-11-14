@@ -1,39 +1,73 @@
-FAQ
+# ❓ FAQ
 
-**Q: Thirst, Hunger and Enrichment aren't working.**
+### Q: Thirst, Hunger, and Enrichment aren't working.
 
-A: Due to a little path finding issue with mobs the Zawa team have currently disabled it in the current version of the mod.
+A: Due to a pathfinding issue with mobs, the Zawa team has currently disabled these features in the existing version of the mod.
 
+### Q: Can you add "X" Animal?
 
-**Q: Can you add 'X' Animal?**
+A: No. We do not develop the Zawa:Evolved mod and cannot choose which animals are added.
+The Zawa team has confirmed they plan to include all animals from Zawa:Rebuilt plus several new ones.
+They work from preset rosters and do not take animal requests.
 
-A: The answer is no, we do not make the Zawa:Evolved mod and have no say over what they add to their mod. We can confirm that they do plan to include all the animals that were in Zawa:Rebuilt plus a few more. They have pre-set rosters and they do not take requests.
+### Q: Will you be adding all the Zawa addons?
 
+A: We will make every effort to test and include official Zawa addons only. However, we cannot guarantee we will be able to add them.
+We will not consider third-party addons not supported by the Zawa Team.
 
-**Q: Will you be adding all the Zawa addons?**
+As of launch, the following addons had been updated to 1.20.1 and are included in our modpack:
 
-A: We will make every effort to test and try to add any of the Official addons, we won't consider any not supported by the Zawa Team. (As of time of opening only our own OmegaZoo, Lil Critters, Essentials and Wonders of the World have been updated to 1.20.1 and are included in our modpack) 
+- OmegaZoo (our own addon)
 
+- Lil Critters
 
-**Q: Can you add other animal mods?**
+- Essentials
 
-A: The simple answer is no. We chose Zawa as we love their style and genuine love of animals and them wanting to include that in a mod. We are very fortunate to work closely with the Zawa Team and will continue to only use their mods when it comes to the animals we have on the server.
-We do have a couple of exceptions, as the Biomes mod we use did add a couple of mobs, but we use the mod for the biomes not the few mobs it adds.
+- Wonders of the World
 
+### Q: Can you add other animal mods?
 
-**Q: Why are there no modded Biomes in the End and Nether?**
+A: No.
+We chose Zawa because we love their style, attention to detail, and genuine passion for animals.
+We also work closely with the Zawa Team and will continue using only their mods for animal content.
 
-A: Unfortunately Oh The Biomes We've Gone have removed their biomes for the End and Nether for 1.20.1. They do have plans to release a separate mod that will include them, as yet no date has been given to when this will be. Once it is released we will test and hopefully get it added to the server.
+We do use a biome mod that happens to include a few mobs, but we use that mod for the biomes, not for the mobs it adds.
 
+### Q: Why are there no modded biomes in the End or Nether?
 
-**Q: Zombies spawned near my villagers? I thought hostile mobs were turned off?**
+A: For 1.20.1, Oh The Biomes We've Gone removed their End and Nether biomes.
+They plan to release a separate mod to restore them, but no release date has been announced.
+Once available, we will test it and hopefully add it to the server.
 
-A: Even though we have hostile mob spawns blocked in the Overworld and Resource world we are unable to stop the Minecraft 'Zombie Siege' mechanic, this happens very rarely but it is important you ensure your villagers are kept somewhere safe.
+### Q: Zombies spawned near my villagers — I thought hostile mobs were turned off?
 
-**Q:I'm not keen on the Sounds mod, can I disable it?**
+A: While hostile mob spawning is disabled in the Overworld and Resource World, we cannot disable the vanilla Zombie Siege mechanic.
 
-A: Yes, you can disable/ remove the following client side only mods: NoFog, Sound Physics Remastered, Ambient Environment, EntityCulling, NotEnoughAnimations and Presence Footsteps.
-To disable in curseforge click the modpack then contents and click the button under active (so the mod is greyed out).
+It is extremely rare, but you should ensure your villagers are kept safely indoors or protected.
+
+### Q: I'm not keen on the Sounds mod. Can I disable it?
+
+A: Yes. These mods are client-side only and safe for you to disable:
+
+- NoFog
+
+- Sound Physics Remastered
+
+- Ambient Environment
+
+- EntityCulling
+
+- NotEnoughAnimations
+
+- Presence Footsteps
+
+To disable them in CurseForge:
+
+- Open the modpack
+
+- Click Contents
+
+- Toggle the Active button so the mod is greyed out
 
 
 
