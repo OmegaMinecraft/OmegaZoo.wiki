@@ -1,4 +1,4 @@
-# 🏡 Claiming
+## 🏡 Claiming
 
 Claiming is an important part of our server.
 Even though griefing and stealing are not allowed, it is still essential to claim your builds for protection and because many of our mob spawning mechanics rely on claims.
