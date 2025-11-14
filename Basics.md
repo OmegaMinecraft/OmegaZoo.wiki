@@ -154,4 +154,13 @@ Find all crates at Spawn or with /ow Crates.
 
 You may also exchange a Tag Crate Key for $150
 
+# 🔐 Player Vaults
+
+All players have access to a personal Player Vault using:
+/pv 1
+
+Additional vaults can be unlocked through Playtime Ranks and Donator Ranks.
+
+Player Vaults provide extra storage you can access anywhere, and the contents cannot be lost or dropped on death — perfect for keeping important items safe while on the move.
+
 
