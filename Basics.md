@@ -72,7 +72,7 @@ Only you can access your own Death Head.
 
 Use /dh list to view all current death locations.
 
-## Loot (Lootr Mod)
+## Loot
 
 We use Lootr to ensure each player gets their own loot from structures.
 
