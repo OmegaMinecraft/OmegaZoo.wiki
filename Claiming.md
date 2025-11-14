@@ -9,6 +9,7 @@ For example:
 
 - Claims prevent wild dangerous animals (such as lions) from spawning inside your enclosures
 
+
 ## 📏 Claiming Etiquette
 
 We understand everyone starts small and needs space to expand their zoo.
@@ -22,12 +23,14 @@ If you discover someone has unknowingly claimed too close:
 
 - If needed, contact staff for assistance
 
+
 ## 📊 Claim Blocks
 
 You can see your total and remaining claim blocks in:
 
 `/menu` → Player Profile (your head)
 You get more overtime just from playing!
+
 
 ## 🌍 Where You Can Claim
 
@@ -37,6 +40,7 @@ Map World → You may claim one map plot
 
 Other worlds (Resource World, Nether, End) → Claiming is disabled as these worlds get reset
 
+
 ## 🔍 Checking Claims
 
 Use a stick and left-click the ground to check:
@@ -45,9 +49,11 @@ Use a stick and left-click the ground to check:
 
 - Who owns the claim
 
+
 ## 📘 Claim Commands
 
 `/claim` Then right-click two opposite corners to create a square claim.
+
 
 **View & Remove Claims**
 
@@ -57,6 +63,7 @@ Use a stick and left-click the ground to check:
 
 `/abandonallclaims` Deletes ALL of your claims
 
+
 **Expand or Shrink Claims**
 
 `/claim expand <amount> <direction>`
@@ -64,6 +71,7 @@ Use a stick and left-click the ground to check:
 `/claim contract <amount> <direction>`
 
 Example: `/claim expand 5 North` Expands the claim 5 blocks to the North.
+
 
 **Trust / Permissions**
 
@@ -75,11 +83,13 @@ Example: `/claim expand 5 North` Expands the claim 5 blocks to the North.
 
 `/trustlist` Lists who has permissions for the claim you are stood in
 
+
 **Claim Modes**
 
 `/modesubdivision` Allows you to create subdivisions inside a claim
 
 `/modebasic` Returns to normal claiming mode
+
 
 ## 🤝 Trust Levels
 
