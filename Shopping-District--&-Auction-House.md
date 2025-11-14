@@ -10,15 +10,21 @@ All you need to do is find a vacant plot and claim it!
 The Shopping District is checked at the end of every month to ensure there are no inactive shops, if a player has been inactive for 30+ days their shop will be offered to anyone who has manager permission on the claim (and doesn't have their own shop claim) or removed with the items being returned to the owner.
 
 # Chest Shop set up
+** Click the Chest Shop Helper at /ow SD for more info on how to set up your shop
+
 * To set up your shop place a chest or a barrel and hold the item you would like to sell
-* Look at the chest and type /ecs create [Buy amount] [Sell amount]
-* Buy amount is how much you wish to sell that item for and sell is if you wish to buy the item from other players
-* If you do not want to buy the item from players write 0 so /ecs 100 0 for example
+* Look at the chest and type /ecs create [amount] [0]
+* Example: **/ecs create 10 0** Players will now buy the item from you for 0
+
+
+* To buy the item from players follow the same setup but change the second number.
+* Example: **/ecs create 0 10** Players will now receive $10 from you in exchange for the item.
+
 * Now click the chest then the redstone for Admin mode where you can add your stock
 * You can also add one line of text and add other admins to your shop in the settings
 
 **Netted or caged animals in the chest shops sometimes wipe the animal they are holding so we recommend you do not sell them in the chest shops**
-Everyone can set up to 10 Chest Shops. Those with Ranks (inc playtime ranks) are able to set up a few more.
+Everyone can set up to 10 Chest Shops. More with Ranks (inc playtime ranks).
 
 # Auction House
 We know how important it is to be able to buy and sell your mobs and not everyone wants to build a shop so we have added an Auction House! You can sell or Auction your items for others to buy or bid on!
