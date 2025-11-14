@@ -1,12 +1,31 @@
-**Resource World**
+## 🌲 Resource World
 
-The Resource world is there for players to gather resources, this is to help keep the Overworld just for your builds and Zoo's.
-The Resource World will be reset every couple of months.
-You cannot claim in the Resource World and it is not there for building in as it will be wiped.
+The Resource World exists for players to gather materials without damaging the main Overworld.
+This helps keep the Overworld reserved for builds, zoos, and long-term projects.
 
+Key points:
 
-**Map World**
+- The Resource World is reset every couple of months
 
-We know how much some players love to create amazing pixel art using maps so we now have a world just for that! (No mobs, no builds etc).
-Players can claim ONE map art area each to create their custom maps.
-You can also build a storage area underneath your Map so it all remains in one claim.
+- You cannot claim in the Resource World
+
+- It is not intended for permanent building
+
+- Anything built there will be wiped on reset
+
+Use this world freely for mining, gathering blocks, exploring, or farming temporary resources.
+
+## 🗺️ Map World
+
+For players who love creating pixel art maps, we provide a dedicated Map World.
+
+Features:
+
+- No mobs
+
+- No terrain interference
+
+- Clean, flat environment for map creation
+
+Players may claim ONE map art area each to create their custom maps.
+You can also build storage or redstone areas underneath your map art, all within the same claim, so your entire project stays organized in one place.
