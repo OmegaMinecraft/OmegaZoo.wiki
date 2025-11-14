@@ -68,17 +68,10 @@ Claim Modes
 '/modesubdivision' Allows you to create subdivisions inside a claim
 '/modebasic' Returns to normal claiming mode
 
-<html><body>
-<!--StartFragment--><html><head></head><body>
-Level | Permissions Granted
--- | --
-accessor | Use doors, buttons, levers
-container | Access chests, crops, animals, etc.
-builder | Break and place blocks
-manager | All of the above + edit claim settings
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+## 🤝 Trust Levels
+Accessor - grants use of doors, buttons & levers
+Container - grants access to containers, crops, animals etc 
+Builder - grants ability to break and place blocks 
+Manager - grants access to all of above, and claim settings
 
 
