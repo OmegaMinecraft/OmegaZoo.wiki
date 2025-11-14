@@ -1,56 +1,113 @@
-**I can't connect to the Hub with the modpack (Possible error message: You are not logged into your Minecraft account.....)**
+# ❗ Connection Issues
+I can't connect to the Hub with the modpack
 
-Unfortunately we are aware of this issue, if you are using our Modpack please do the following:
-- Once the modpack is installed click the 3 dots next to the 'play' button.
-- Then select 'Profile Options' and scroll down to 'Additional Arguments' and enter the following in that section:
+Possible error message: "You are not logged into your Minecraft account…"
 
-  **-Djava.net.preferIPv4Stack=true** (must include the - at the start)
-- Click Done then you should be good to Play!
+Unfortunately, this is a known issue. If you are using our Modpack, follow these steps:
+
+- Fix (Modpack Users)
+
+- After the modpack is installed, click the three dots next to the Play button.
+
+- Select Profile Options.
+
+- Scroll down to Additional Arguments.
+
+- Add the following line exactly as shown: `-Djava.net.preferIPv4Stack=true` (The leading dash must be included.)
+
+- Click Done, then try launching the modpack again.
 <img width="463" height="548" alt="Screenshot (657)" src="https://github.com/user-attachments/assets/8938d719-85a3-43a7-a274-bafc79aba491" />
 
+### Fix (Manual Install Users)
 
-**For those that add the mods manually you will need to do this.**
-- Just click the "more options" drop down when creating or editing the the installation/profile.
-- Then add the following as shown in the picture **-Djava.net.preferIPv4Stack=true** (must include the - at the start)
+If you installed mods manually:
+
+- Open the installation/profile in your launcher.
+
+- Click More Options.
+
+- Under JVM Arguments, add: `-Djava.net.preferIPv4Stack=true` (The leading dash must be included.)
 
 <img width="576" height="686" alt="image" src="https://github.com/user-attachments/assets/fdca4e2d-6c43-45f7-9f8a-811d148e9bee" />
 
 
-**Other Known Issues**
-- /sit sometimes places the player a few pixels too low.
+# 🐛 Other Known Issues
+- `/sit` places the player slightly too low. A minor visual bug — purely cosmetic.
 
-- Editing Signs - Unable to edit signs that have used the colour codes, needs to be broken and placed again.
+### Editing Signs
 
-- For those that add the mods manually you may notice a visual glitch with certain models (shadows on them) to fix go to your forge-client.toml and make this setting true instead of false.
+- Signs that contain colour codes cannot be edited.
+- You must break and replace the sign to edit it.
 
-    #EXPERIMENTAL: Enable the Forge block rendering pipeline - fixes the lighting of custom models.
-    experimentalForgeLightPipelineEnabled = true
+### Shadow Glitch (Manual Install Only)
 
-- If untrusted player tries to break placed head it turns into a steve head but only for them (visual glitch) relog fixes it.
-- /menu doesn't work in Resource and Nether as claims are disabled (it links to it to show your claimblocks).
-- We experienced a bit of a fog white out during testing, this made seeing in the Nether and the End very difficult. To help with this we have added a 'NoFog' mod to the modpack. If you prefer to have the fog or if there are any issues with shaders or anything you can disable the mod in Curseforge by clicking the modpack then contents and click the button under active _(picture is showing the old modpack and is just for showing how to disable a mod)_.
+Some players may see shadow artifacts on models.
 
-**This can only be done for client side only mods.(i.e: NoFog, Sound Physics Remastered, Ambient Environment, EntityCulling, NotEnoughAnimations, Presence Footsteps**
+Fix:
+Edit your forge-client.toml file and change this setting:
 
-<img width="650" height="345" alt="Screenshot (649)" src="https://github.com/user-attachments/assets/b43f5d70-d32d-4485-b6f2-72b2f20b8ea5" />
+`#EXPERIMENTAL: Enable the Forge block rendering pipeline - fixes the lighting of custom models.
+experimentalForgeLightPipelineEnabled = true`
 
-# **NETTED MOB DATA ISSUE**
+### Breaking Heads as an Untrusted Player
 
-We have identified the cause of the issue where netted mobs occasionally lose their data. Unfortunately, this is due to a bug in the server software we are required to use. The developers have been informed, but there is currently no timeline for a fix.
+If an untrusted player tries to break a placed head, it may appear as a Steve head for them only.
+This is visual only — relogging fixes it.
 
-In the meantime, please take extra caution when handling nets and potentially other items (although we have not yet received reports of issues with other items):
-- Use shift-click whenever possible to reduce the risk of data loss.
-- Capture Cages will soon be available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
+### /menu in Resource World / Nether
 
-If you choose to use a net going forward:
-- Take a screenshot of the mob details (the information shown when you hover over the net: variant, gender, etc.).
-- Keep this screenshot, as it will be required for Staff to replace the mob if its data is wiped.
-- Report the issue to Staff, who will collect the “broken” net and provide a replacement mob.
+The `/menu` command does not function in these worlds because claiming is disabled there.
+It links to claimblock info, which only works in the Overworld.
 
-We apologize for the inconvenience and appreciate your patience while we await an official fix from the developers.
+### Fog Visual Issue (Whiteout Effect)
 
-Thank you for your understanding.
+During testing we encountered extreme fog effects, especially in the Nether & End.
+To address this, we included the NoFog mod in the modpack.
+
+If you prefer the fog, or have issues with shaders:
+
+You can disable NoFog:
+
+- Open CurseForge
+
+- Click the modpack → Contents
+
+- Click the toggle under Active (should become greyed out)
+
+- Only the following are safe to disable (client-side only mods):
+NoFog, Sound Physics Remastered, Ambient Environment, EntityCulling, NotEnoughAnimations, Presence Footsteps
 
 
+### 🧾 Netted Mob Data Issue
+
+We have identified the cause of occasional data loss when using nets to capture mobs.
+This is due to a bug in the server software we are required to use.
+The developers have been notified, but there is currently no ETA for a fix.
+
+Until then, please take extra care when using nets.
+
+Recommended Temporary Workarounds
+✔ Use Shift-Click
+
+Shift-clicking when capturing or moving netted mobs appears to greatly reduce data loss.
+
+✔ Use Capture Cages (Recommended)
+
+Capture Cages will soon be available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
+
+## ⚠️ If You Choose to Use Nets
+
+To help staff restore your mob if data is lost:
+
+Take a screenshot of the mob details shown when hovering over the net
+(e.g., variant, gender, etc.).
+
+Keep the screenshot — staff will need it for verification.
+
+Report the issue to staff.
+
+Staff will collect the broken net and provide a replacement mob.
+
+We sincerely apologize for the inconvenience and appreciate your patience while we wait for the official fix.
 
 
