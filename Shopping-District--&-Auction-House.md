@@ -1,45 +1,143 @@
-# Shopping District
-We have a dedicated Shopping District set up for all players to use /owarp sd You can also find the Server Shops here.
-All you need to do is find a vacant plot and claim it!
+# 🛍️ Shopping District
 
-* To ensure everyone has the opportunity to make a shop and sell items it is currently ONE plot per player.
-* Each plot is 20x20 in size.
-* Shops should not connect build wise, but a path or bridge is allowed between Shops.
-* As this is a communal area please be mindful and do not use excessive red stone or item frames etc that could cause lag.
+The Shopping District is available to all players at:
+/owarp sd
 
-The Shopping District is checked at the end of every month to ensure there are no inactive shops, if a player has been inactive for 30+ days their shop will be offered to anyone who has manager permission on the claim (and doesn't have their own shop claim) or removed with the items being returned to the owner.
+You will also find the Server Shops here.
+To start your own shop, simply find a vacant plot and claim it.
 
-# Chest Shop set up
-Click the Chest Shop Helper at /ow SD for more info on how to set up your shop
+🧱 Plot Rules
 
-**Sell to others**
-* To set up your shop place a chest or a barrel and hold the item you would like to sell
-* Look at the chest and type /ecs create [amount] [0]
-* Example: **/ecs create 10 0** Players will now buy the item from you for 0
+ONE plot per player
 
-**Buy from Others**
-* To buy the item from players follow the same setup but change the second number.
-* Example: **/ecs create 0 10** Players will now receive $10 from you in exchange for the item.
+Each plot is 20×20
 
-* Now click the chest then the redstone for Admin mode where you can add your stock
-* You can also add one line of text and add other admins to your shop in the settings
+Shops must not connect build-wise
 
-**Netted or caged animals in the chest shops sometimes wipe the animal they are holding so we recommend you do not sell them in the chest shops**
-Everyone can set up to 10 Chest Shops. More with Ranks (inc playtime ranks).
+Paths or bridges between shops are allowed
 
-# Auction House
-We know how important it is to be able to buy and sell your mobs and not everyone wants to build a shop so we have added an Auction House! You can sell or Auction your items for others to buy or bid on!
+This is a shared area — please avoid excessive redstone, item frames, or anything that may cause lag
 
-Everyone can have up to 10 Auction items for sale. Those with Ranks (inc playtime ranks) are able to sell a few more.
+🔍 Monthly Shop Check
 
-Each Auction or not sold item will expire after 24 hours. Be sure to collect them from your expired Auctions section as they still count towards your limit while in there. If you cancel your Auction they will also be placed in here.
+At the end of every month, staff review the Shopping District:
 
-Netted mobs will only show the Animal type, not the Gender or Variant so we recommend you use an anvil and name it, for Example, for a female Capybara Cashew Variant rename it: F Cashew. Caged Animals will show all this information.
+If a player has been inactive for 30+ days, their shop will be:
 
-- To see what Auctions are available type **/ah**
-- To start an Auction or Sell an item simply hold the item and type **/ah auction**
-- Every Auction is a minimum of $25, you can edit the amount on the screen that pops up. You can also select if you wish to Sell or have players Bid on your item.
-- If you're selling a stack (no matter the size) it will allow others to buy as many as they like. Example: Selling 10 Cobblestone for $100, it will show $100 for 10 and/or $10 for 1.
+Offered to any manager-level trusted players on the claim (who do not already own a shop)
+
+OR removed, with all items returned to the shop owner
+
+# 🪙 Chest Shop Setup
+
+For an in-game guide, click the Chest Shop Helper at /ow SD.
+
+Below is the setup process:
+
+Selling to Others
+
+Place a chest or barrel
+
+Hold the item you wish to sell
+
+Look at the chest and type:
+/ecs create [amount] [0]
+
+Example:
+/ecs create 10 0
+Players will now buy the item from you for $10 each.
+
+Buying From Players
+
+Follow the same steps, but change the second number:
+
+Example:
+/ecs create 0 10
+Players will now sell the item to you and receive $10.
+
+Admin Mode & Settings
+
+After creating the shop:
+
+Click the chest
+
+Click the redstone icon to access Admin Mode
+
+Add stock
+
+Add one line of text
+
+Add other admins to your shop
+
+⚠️ Note About Selling Animals
+
+Netted or caged animals in chest shops can lose their stored animal data.
+We do not recommend selling them through chest shops.
+
+🔢 Shop Limits
+
+Every player may set up to 10 Chest Shops
+
+Higher ranks (including playtime ranks) may create more
+
+# 🏦 Auction House
+
+Not everyone wants to build a shop — so we also offer an Auction House!
+
+You can sell or auction items or mobs for others to buy or bid on.
+
+📦 Auction Limits
+
+Every player may list up to 10 items
+
+Higher ranks (including playtime ranks) may list more
+
+Auctions and unsold items expire after 24 hours
+
+Expired items go to your Expired Auctions tab
+
+Items still count toward your limit until collected
+
+Cancelling an auction also sends the item to the Expired section
+
+🐾 Selling Netted Mobs
+
+Netted mobs only show animal type (not gender or variant)
+
+We recommend renaming them using an anvil before selling
+
+Example:
+Female Cashew Variant Capybara → rename to:
+F Cashew
+
+Caged animals show all relevant information and are safer to sell
+
+# 📘 Auction Commands
+
+View all auctions:
+/ah
+
+Start an auction or list an item:
+Hold the item → /ah auction
+
+Minimum auction price is $25
+
+You can choose between:
+
+Sell (buy instantly)
+
+Bid (auction style)
+
+🧱 Selling Stacks
+
+If you sell a stack, players can buy any quantity from it.
+
+Example:
+Selling 10 cobblestone for $100
+
+Will show $100 for 10
+
+And $10 for 1
 
 
 
