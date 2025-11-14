@@ -1,10 +1,8 @@
-##Server Guide
-
-##Starter Kit
+## Starter Kit
 
 When you first join the server, you will automatically receive a Starter Kit to help you begin your adventure.
 
-#Mobs & Spawning
+# Mobs & Spawning
 
 We use the Zawa: Evolved mod, which adds a wide selection of animals. Some passive, some reactive, and some extremely dangerous!
 
@@ -22,7 +20,7 @@ Because of the added wildlife:
 
 - Passive vanilla mobs
 
-*Special Exceptions
+* Special Exceptions
 These hostile vanilla mobs can appear, but only in their intended locations:
 
 - Warden
