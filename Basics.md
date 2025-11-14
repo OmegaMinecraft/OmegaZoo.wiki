@@ -1,4 +1,5 @@
-#Server Guide
+##Server Guide
+
 ##Starter Kit
 
 When you first join the server, you will automatically receive a Starter Kit to help you begin your adventure.
