@@ -1,4 +1,4 @@
-# 🎯 Bounty Boards
+## 🎯 Bounty Boards
 
 Bounty Boards are available at Spawn (/ow Bounties).
 
