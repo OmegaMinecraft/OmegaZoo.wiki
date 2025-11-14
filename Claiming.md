@@ -67,13 +67,13 @@ Example: `/claim expand 5 North` Expands the claim 5 blocks to the North.
 
 **Trust / Permissions**
 
-`/trust <player> <level>`
+`/trust <player> <level>` Gives the player trust permissions in your current claim
 
-`/untrust <player>`
+`/untrust <player>` Removes that players access to a claim
 
-`/untrustall <player>`
+`/untrustall <player>` Removes that players access to all claims
 
-`/trustlist`
+`/trustlist` Lists who has permissions for the claim you are stood in
 
 **Claim Modes**
 
