@@ -15,7 +15,7 @@ Because of the added wildlife:
 
 ## 🌍 Overworld & Resource World Spawning
 
-### Naturally Spawning Mobs:
+<h3>Hidden Heading</h3> Naturally Spawning Mobs:
 
 - Zawa: Evolved mobs (inc Zawa Addons)
 
