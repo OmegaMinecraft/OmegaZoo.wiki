@@ -75,7 +75,7 @@ Instead:
 
 Only you can access your own Death Head.
 
-Use /dh list to view all current death locations.
+Use `/dh list` to view all current death locations.
 
 
 ## 🎁 Loot
@@ -101,7 +101,7 @@ A warning will appear in chat before each wipe.
 
 - Use a Name Tag to prevent your mob from being wiped.
 
-- Name Tags can be purchased at the Shopping District (/ow SD).
+- Name Tags can be purchased at the Shopping District `/ow SD`
 
 ### Zawa Babies
 
@@ -122,7 +122,7 @@ You can vote for the server once per day, receiving:
 
 - 2 Vote Crate Keys and $100
 
-Use /vote to access the vote links.
+Use `/vote` to access the vote links.
 
 ### Vote Party
 
@@ -150,14 +150,13 @@ Find all crates at Spawn or with /ow Crates.
 
 - Choose any tag from the menu
 
-- Enable your tag using /tags
+- Enable your tag using `/tags`
 
 You may also exchange a Tag Crate Key for $150
 
 # 🔐 Player Vaults
 
-All players have access to a personal Player Vault using:
-/pv 1
+All players have access to a personal Player Vault using: `/pv 1`
 
 Additional vaults can be unlocked through Playtime Ranks and Donator Ranks.
 
