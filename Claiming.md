@@ -6,6 +6,7 @@ Even though griefing and stealing are not allowed, it is still essential to clai
 For example:
 
 - Spawners only work inside a claim
+
 - Claims prevent wild dangerous animals (such as lions) from spawning inside your enclosures
 
 ## 📏 Claiming Etiquette
@@ -24,6 +25,7 @@ If you discover someone has unknowingly claimed too close:
 ## 📊 Claim Blocks
 
 You can see your total and remaining claim blocks in:
+
 '/menu' → Player Profile (your head)
 You get more overtime just from playing!
 
