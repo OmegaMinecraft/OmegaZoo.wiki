@@ -1,4 +1,4 @@
-## 🌲 Resource World
+#🌲 Resource World
 
 The Resource World exists for players to gather materials without damaging the main Overworld.
 This helps keep the Overworld reserved for builds, zoos, and long-term projects.
@@ -15,7 +15,7 @@ Key points:
 
 Use this world freely for mining, gathering blocks, exploring, or farming temporary resources.
 
-## 🗺️ Map World
+# 🗺️ Map World
 
 For players who love creating pixel art maps, we provide a dedicated Map World.
 
