@@ -1,28 +1,84 @@
-Claiming is an important part of our Server, even though Griefing and Stealing are not allowed it is still important to claim your builds. Our spawning mechanics also rely on it. Spawners will only work in a claimed area and it also stops things like wild lions spawning inside your Zebra enclosure.
+# 🏡 Claiming
 
-As everyone starts off small with a plan to expand their Zoo we do ask that you try to not claim within 100 blocks of another player. We know this isn't always easy as you might not see another player has claimed. So if you do find someone has claimed too close to you we recommend you reach out as they might be happy to move or you might come to an agreement on expanding in opposite directions. Otherwise please reach out to a member of staff for help.
+Claiming is an important part of our server.
+Even though griefing and stealing are not allowed, it is still essential to claim your builds for protection and because many of our mob spawning mechanics rely on claims.
 
-You can see your total and remaining amount of claimblocks in the **/menu** in your player profile (Head).
+For example:
 
-**You can only claim in the Main Overworld (and a Map plot in the Map world)**
+Spawners only work inside a claim
 
-You can use a stick to hit the ground to see if it is claimed and by who.
-- /claim - Use this to claim, Then Right-click two opposite corners to form a square
-- /claimslist - See all the claims you have
-- /abandonclaim - Deletes the claim you are standing in
-- /abandonallclaims - Deletes all your claims
-- /claim expand [amount] [direction] - Example: /claim expand 5 North will expand the claim you're standing in 5 blocks North
-- /claim contract [amount] [direction] - Example: /claim contract 5 North will shrink the claim you're standing in 5 blocks from the North side
-- /trust [playername] [level] - Gives the player trust permissions in your current claim
-- /untrust playername - Removes that players access to a claim
-- /untrustall playername - Removes that players access to all claims
-- /trustlist - Lists who has permissions for the claim you are stood in
-- /modesubdivision - Switches claiming mode to subdivide a claim
-- /modebasic - Switches claiming mode back to basic
+Claims prevent wild dangerous animals (such as lions) from spawning inside your enclosures
 
-**Levels of Trust**
-- accessor - grants use of doors, buttons & levers
-- container - grants access to containers, crops, animals, etc
-- builder - grants ability to break and place blocks
-- manager - grants access to all of above, and claim settings
+## 📏 Claiming Etiquette
+
+We understand everyone starts small and needs space to expand their zoo.
+Because of this, please avoid claiming within 100 blocks of another player.
+
+If you discover someone has unknowingly claimed too close:
+
+- Reach out to them — they may be willing to move
+
+- You may agree to expand in opposite directions
+
+- If needed, contact staff for assistance
+
+## 📊 Claim Blocks
+
+You can see your total and remaining claim blocks in:
+'/menu' → Player Profile (your head)
+You get more overtime just from playing!
+
+## 🌍 Where You Can Claim
+
+Main Overworld → Full claiming allowed
+
+Map World → You may claim one map plot
+
+Other worlds (Resource World, Nether, End) → Claiming is disabled as these worlds get reset
+
+## 🔍 Checking Claims
+
+Use a stick and left-click the ground to check:
+
+- Whether an area is claimed
+
+- Who owns the claim
+
+## 📘 Claim Commands
+Basic Claiming
+'/claim' Then right-click two opposite corners to create a square claim.
+
+View & Remove Claims
+'/claimslist' Lists all your claims
+'/abandonclaim' Deletes the claim you're standing in
+'/abandonallclaims' Deletes ALL of your claims
+
+Expand or Shrink Claims
+'/claim expand <amount> <direction>'
+'/claim contract <amount> <direction>'
+Example: '/claim expand 5 North' Expands the claim 5 blocks to the North.
+
+Trust / Permissions
+'/trust <player> <level>'
+'/untrust <player>'
+'/untrustall <player>'
+'/trustlist'
+
+Claim Modes
+'/modesubdivision' Allows you to create subdivisions inside a claim
+'/modebasic' Returns to normal claiming mode
+
+<html><body>
+<!--StartFragment--><html><head></head><body>
+Level | Permissions Granted
+-- | --
+accessor | Use doors, buttons, levers
+container | Access chests, crops, animals, etc.
+builder | Break and place blocks
+manager | All of the above + edit claim settings
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 
