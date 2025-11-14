@@ -46,7 +46,7 @@ Use a stick and left-click the ground to check:
 - Who owns the claim
 
 ## 📘 Claim Commands
-Basic Claiming
+
 `/claim` Then right-click two opposite corners to create a square claim.
 
 **View & Remove Claims**
@@ -58,6 +58,7 @@ Basic Claiming
 `/abandonallclaims` Deletes ALL of your claims
 
 **Expand or Shrink Claims**
+
 `/claim expand <amount> <direction>`
 
 `/claim contract <amount> <direction>`
