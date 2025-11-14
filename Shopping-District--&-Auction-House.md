@@ -12,11 +12,12 @@ The Shopping District is checked at the end of every month to ensure there are n
 # Chest Shop set up
 Click the Chest Shop Helper at /ow SD for more info on how to set up your shop
 
+**Sell to others**
 * To set up your shop place a chest or a barrel and hold the item you would like to sell
 * Look at the chest and type /ecs create [amount] [0]
 * Example: **/ecs create 10 0** Players will now buy the item from you for 0
 
-
+**Buy from Others**
 * To buy the item from players follow the same setup but change the second number.
 * Example: **/ecs create 0 10** Players will now receive $10 from you in exchange for the item.
 
