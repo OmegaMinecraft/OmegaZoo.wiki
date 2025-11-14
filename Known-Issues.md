@@ -32,7 +32,8 @@ If you installed mods manually:
 
 
 # 🐛 Other Known Issues
-- `/sit` places the player slightly too low. A minor visual bug — purely cosmetic.
+
+`/sit` places the player slightly too low. A minor visual bug — purely cosmetic.
 
 ### Editing Signs
 
@@ -87,26 +88,23 @@ The developers have been notified, but there is currently no ETA for a fix.
 Until then, please take extra care when using nets.
 
 Recommended Temporary Workarounds
-✔ Use Shift-Click
 
-Shift-clicking when capturing or moving netted mobs appears to greatly reduce data loss.
+✔ Use Shift-Click: Shift-clicking when capturing or moving netted mobs appears to greatly reduce data loss.
 
-✔ Use Capture Cages (Recommended)
-
-Capture Cages will soon be available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
+✔ Use Capture Cages (Recommended): Capture Cages will soon be available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
 
 ## ⚠️ If You Choose to Use Nets
 
 To help staff restore your mob if data is lost:
 
-Take a screenshot of the mob details shown when hovering over the net
+- Take a screenshot of the mob details shown when hovering over the net
 (e.g., variant, gender, etc.).
 
-Keep the screenshot — staff will need it for verification.
+- Keep the screenshot — staff will need it for verification.
 
-Report the issue to staff.
+- Report the issue to staff.
 
-Staff will collect the broken net and provide a replacement mob.
+- Staff will collect the broken net and provide a replacement mob.
 
 We sincerely apologize for the inconvenience and appreciate your patience while we wait for the official fix.
 
