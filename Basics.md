@@ -140,7 +140,7 @@ Find all crates at Spawn or with /ow Crates.
 
 - Tag Crate
 
-# Tag Crate Details
+### Tag Crate Details
 
 - Right-click the Tag Crate with a Tag Crate Key
 
