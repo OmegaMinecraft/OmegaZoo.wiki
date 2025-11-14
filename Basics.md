@@ -1,41 +1,154 @@
-On joining the server you will receive a Starter Kit, this is to help you get started on your journey.
+#Server Guide
+##Starter Kit
 
-We use the wonderful Zawa:Evolved mod, which adds a wide variety of animals to the world, some are passive, some get angry if you hit them and some are just wildly dangerous. For this reason, vanilla hostile mobs do not spawn in the Overworld but can be obtained with spawners.
+When you first join the server, you will automatically receive a Starter Kit to help you begin your adventure.
 
-# Mobs/ Spawning
-In the Overworld and Resource World only Zawa mobs and passive Vanilla mobs will naturally spawn. The only exceptions to this are the Warden, hostile mobs that spawn within the Mansion, one time Elder Guardians at Ocean Monuments, Pillagers at their Outpost (ONLY in Resource World) and the very rare 'Zombie Siege' vanilla mechanic.
+#Mobs & Spawning
 
-**All Nether and End mobs will spawn in as normal.**
+We use the Zawa: Evolved mod, which adds a wide selection of animals. Some passive, some reactive, and some extremely dangerous!
 
-We have made a spreadsheet to include all the animals, pulling from the Mod Wiki's. [Animal List](https://docs.google.com/spreadsheets/d/1F3Ye2gh-QyPDlsllOtMzBlXTNu8mv-O2lFEQwEOjesQ/edit?usp=sharing)
+Because of the added wildlife:
 
-# Spawners
-Spawners will only work inside of a claim (except for the nether, they work as normal there). 
-Some Donator ranks have the ability to change the spawner mob by shift right clicking or by using the command. Spawn eggs do not work with the spawners.
+- Vanilla hostile mobs do not naturally spawn in the Overworld
+(except in specific structures or rare events).
 
-# Dying
-This is a Survival server, you do not keep your inventory after death. Instead your head will be placed where you died (unless it was in lava) and contains all the items you had on you. You have 7 minutes to get back to your death location before the head despawns.
-Simply click the head to receive your items (Only the player that died can retrieve the items).
-To see a list of your Dead Chests **/dh list**
+- They can still be obtained using spawners.
 
-# Loot
-We also use the popular mod Lootr. This ensures everyone has the opportunity to get the Loot from Villages, End Cities and Nether Structures. This is applied in the Resource World, The End and The Nether it is NOT applied to the main Overworld so players are able to destroy/ remove chests and claim.
+##Overworld & Resource World Spawning
+*Naturally Spawning Mobs
 
-# Entity Wipe/ Mobs in Chunks
-There is an entity Wipe every 20 minutes, this helps us manage mob amounts and reduce possible causes of lag. To ensure your mob is not wiped you will need to name tag it, you can purchase Name Tags from the Server Shop at the Shopping District /ow SD
+- Zawa: Evolved mobs (inc Zawa Addons)
 
-Warnings are given in the chat before an Entity Wipe happens.
-We have it enabled that all Zawa mob babies from breeding are automatically named to stop them being wiped. You can rename them as usual with a Name Tag.
+- Passive vanilla mobs
 
-We do have it limited to a max of 30 mobs per chunk, so any mobs over that limit will vanish in the chunk. To check where the borders of a chunk are you can press F3 & G together and it will show the outlines.
+*Special Exceptions
+These hostile vanilla mobs can appear, but only in their intended locations:
 
-# Voting/ Crates
-You can vote for our server once a Day to receive 2 Vote Crate Keys and $100, there's also a random chance to win a Lucky Reward! /vote
-There is also a Vote Party for every 40 Votes made which gives a few more rewards to those that voted.
-You can find our Crates at Spawn or /ow Crates
+- Warden
 
-We have 5 Crates: Gear, Animal, Omega, Vote and Tag
-This season you can use the Tag Crate to select a Tag you'd like, simply click on the Tag crate with a Tag Crate Key and select the Tag you would like! then use /tags to enable it.
-There is also an option to exchange your Tag Crate Key for $150.
+- Hostile mobs inside Woodland Mansions
+
+- Elder Guardians in Ocean Monuments (one-time spawn per structure)
+
+- Pillagers at Outposts (Resource World only)
+
+- Zombie Siege events (very rare vanilla mechanic)
+
+##Nether & End
+
+All Nether and End mobs spawn normally.
+
+##Animal List
+
+We try to maintain a full list of all the animals on the server (sourced from the different Zawa wikis) in a shared spreadsheet:
+[Animal List](https://docs.google.com/spreadsheets/d/1F3Ye2gh-QyPDlsllOtMzBlXTNu8mv-O2lFEQwEOjesQ/edit?usp=sharing)
+
+#Spawners
+
+Spawners only function inside claims
+(except in the Nether, where they behave normally).
+
+Certain ranks may change the mob type by:
+
+- Shift-right-clicking the spawner
+
+- Using the appropriate command
+
+Spawn eggs will not work on spawners.
+
+#Death System
+
+This is a Survival server, you do not keep your inventory on death.
+
+Instead:
+
+- A Death Head is placed exactly where you died, that contains all your items
+(unless it fell into lava).
+
+- It contains all your items.
+
+- You have 7 minutes to retrieve it before it despawns.
+
+Only you can access your own Death Head.
+
+Use /dh list to view all current death locations.
+
+#Loot (Lootr Mod)
+
+We use Lootr to ensure each player gets their own loot from structures.
+
+Lootr is active in:
+
+- Resource World
+
+- The Nether
+
+- The End
+
+Lootr is not active in the Overworld, where players may freely break or claim chests.
+
+#Entity Wipe & Chunk Limits
+*Entity Wipe
+
+Every 15 minutes, an automatic entity wipe clears un-named mobs to reduce lag.
+A warning will appear in chat before each wipe.
+
+*Protecting Your Mobs
+
+- Use a Name Tag to prevent your mob from being wiped.
+
+- Name Tags can be purchased at the Shopping District (/ow SD).
+
+*Zawa Babies
+
+All baby Zawa animals from breeding are automatically named, meaning they will not be wiped.
+You can still rename them normally with a Name Tag.
+
+*Chunk Mob Limit
+
+- Maximum 30 mobs per chunk
+
+- Any mobs beyond this limit will automatically vanish
+
+Press F3 + G to show chunk boundaries
+
+#Voting & Crates
+*Daily Voting
+
+You can vote for the server once per day, receiving:
+
+- 2 Vote Crate Keys and $100
+
+Use /vote to access the vote links.
+
+*Vote Party
+
+Every 40 votes, a Vote Party triggers, rewarding everyone who voted during the cycle!
+
+##Crates
+
+Find all crates at Spawn or with /ow Crates.
+
+Available Crates
+
+- Gear Crate
+
+- Animal Crate
+
+- Omega Crate
+
+- Vote Crate
+
+- Tag Crate
+
+*Tag Crate Details
+
+- Right-click the Tag Crate with a Tag Crate Key
+
+- Choose any tag from the menu
+
+- Enable your tag using /tags
+
+You may also exchange a Tag Crate Key for $150
 
 
