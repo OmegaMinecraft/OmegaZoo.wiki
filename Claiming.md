@@ -26,7 +26,7 @@ If you discover someone has unknowingly claimed too close:
 
 You can see your total and remaining claim blocks in:
 
-'/menu' → Player Profile (your head)
+`/menu` → Player Profile (your head)
 You get more overtime just from playing!
 
 ## 🌍 Where You Can Claim
@@ -47,26 +47,26 @@ Use a stick and left-click the ground to check:
 
 ## 📘 Claim Commands
 Basic Claiming
-'/claim' Then right-click two opposite corners to create a square claim.
+`/claim` Then right-click two opposite corners to create a square claim.
 
-View & Remove Claims
-'/claimslist' Lists all your claims
-'/abandonclaim' Deletes the claim you're standing in
-'/abandonallclaims' Deletes ALL of your claims
+**View & Remove Claims**
+`/claimslist` Lists all your claims
+`/abandonclaim` Deletes the claim you're standing in
+`/abandonallclaims` Deletes ALL of your claims
 
-Expand or Shrink Claims
-'/claim expand <amount> <direction>'
-'/claim contract <amount> <direction>'
-Example: '/claim expand 5 North' Expands the claim 5 blocks to the North.
+**Expand or Shrink Claims**
+`/claim expand <amount> <direction>`
+`/claim contract <amount> <direction>`
+Example: `/claim expand 5 North` Expands the claim 5 blocks to the North.
 
-Trust / Permissions
-'/trust <player> <level>'
-'/untrust <player>'
-'/untrustall <player>'
-'/trustlist'
+**Trust / Permissions**
+`/trust <player> <level>`
+`/untrust <player>`
+`/untrustall <player>`
+`/trustlist`
 
-Claim Modes
-'/modesubdivision' Allows you to create subdivisions inside a claim
+**Claim Modes**
+`/modesubdivision` Allows you to create subdivisions inside a claim
 '/modebasic' Returns to normal claiming mode
 
 ## 🤝 Trust Levels
