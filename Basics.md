@@ -14,13 +14,13 @@ Because of the added wildlife:
 - They can still be obtained using spawners.
 
 ## Overworld & Resource World Spawning
-*Naturally Spawning Mobs
+**Naturally Spawning Mobs:**
 
 - Zawa: Evolved mobs (inc Zawa Addons)
 
 - Passive vanilla mobs
 
-* Special Exceptions
+**Special Exceptions**
 These hostile vanilla mobs can appear, but only in their intended locations:
 
 - Warden
@@ -87,23 +87,23 @@ Lootr is active in:
 Lootr is not active in the Overworld, where players may freely break or claim chests.
 
 ## Entity Wipe & Chunk Limits
-*Entity Wipe
+**Entity Wipe**
 
 Every 15 minutes, an automatic entity wipe clears un-named mobs to reduce lag.
 A warning will appear in chat before each wipe.
 
-*Protecting Your Mobs
+**Protecting Your Animals**
 
 - Use a Name Tag to prevent your mob from being wiped.
 
 - Name Tags can be purchased at the Shopping District (/ow SD).
 
-*Zawa Babies
+**Zawa Babies**
 
 All baby Zawa animals from breeding are automatically named, meaning they will not be wiped.
 You can still rename them normally with a Name Tag.
 
-*Chunk Mob Limit
+**Chunk Mob Limit**
 
 - Maximum 30 mobs per chunk
 
@@ -112,7 +112,7 @@ You can still rename them normally with a Name Tag.
 Press F3 + G to show chunk boundaries
 
 ## Voting & Crates
-*Daily Voting
+**Daily Voting**
 
 You can vote for the server once per day, receiving:
 
@@ -120,7 +120,7 @@ You can vote for the server once per day, receiving:
 
 Use /vote to access the vote links.
 
-*Vote Party
+**Vote Party**
 
 Every 40 votes, a Vote Party triggers, rewarding everyone who voted during the cycle!
 
@@ -140,7 +140,7 @@ Available Crates
 
 - Tag Crate
 
-*Tag Crate Details
+**Tag Crate Details**
 
 - Right-click the Tag Crate with a Tag Crate Key
 
