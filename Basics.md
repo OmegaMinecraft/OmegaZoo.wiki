@@ -2,7 +2,7 @@
 
 When you first join the server, you will automatically receive a Starter Kit to help you begin your adventure.
 
-## Mobs & Spawning
+## 🦁 Mobs & Spawning
 
 We use the Zawa: Evolved mod, which adds a wide selection of animals. Some passive, some reactive, and some extremely dangerous!
 
@@ -13,7 +13,7 @@ Because of the added wildlife:
 
 - They can still be obtained using spawners.
 
-## Overworld & Resource World Spawning
+## 🌍 Overworld & Resource World Spawning
 **Naturally Spawning Mobs:**
 
 - Zawa: Evolved mobs (inc Zawa Addons)
@@ -33,11 +33,11 @@ These hostile vanilla mobs can appear, but only in their intended locations:
 
 - Zombie Siege events (very rare vanilla mechanic)
 
-## Nether & End
+## 🔥 Nether & End
 
 All Nether and End mobs spawn normally.
 
-## Animal List
+## 🐾 Animal List
 
 We try to maintain a full list of all the animals on the server (sourced from the different Zawa wikis) in a shared spreadsheet:
 [Animal List](https://docs.google.com/spreadsheets/d/1F3Ye2gh-QyPDlsllOtMzBlXTNu8mv-O2lFEQwEOjesQ/edit?usp=sharing)
@@ -55,7 +55,7 @@ Certain ranks may change the mob type by:
 
 Spawn eggs will not work on spawners.
 
-## Death System
+## 💀 Death System
 
 This is a Survival server, you do not keep your inventory on death.
 
@@ -72,7 +72,7 @@ Only you can access your own Death Head.
 
 Use /dh list to view all current death locations.
 
-## Loot
+## 🎁 Loot
 
 We use Lootr to ensure each player gets their own loot from structures.
 
@@ -86,7 +86,7 @@ Lootr is active in:
 
 Lootr is not active in the Overworld, where players may freely break or claim chests.
 
-## Entity Wipe & Chunk Limits
+## 🧹 Entity Wipe & Chunk Limits
 **Entity Wipe**
 
 Every 15 minutes, an automatic entity wipe clears un-named mobs to reduce lag.
@@ -111,7 +111,7 @@ You can still rename them normally with a Name Tag.
 
 Press F3 + G to show chunk boundaries
 
-## Voting & Crates
+## 🗳️ Voting & Crates
 **Daily Voting**
 
 You can vote for the server once per day, receiving:
