@@ -50,29 +50,44 @@ Basic Claiming
 `/claim` Then right-click two opposite corners to create a square claim.
 
 **View & Remove Claims**
+
 `/claimslist` Lists all your claims
+
 `/abandonclaim` Deletes the claim you're standing in
+
 `/abandonallclaims` Deletes ALL of your claims
 
 **Expand or Shrink Claims**
 `/claim expand <amount> <direction>`
+
 `/claim contract <amount> <direction>`
+
 Example: `/claim expand 5 North` Expands the claim 5 blocks to the North.
 
 **Trust / Permissions**
+
 `/trust <player> <level>`
+
 `/untrust <player>`
+
 `/untrustall <player>`
+
 `/trustlist`
 
 **Claim Modes**
+
 `/modesubdivision` Allows you to create subdivisions inside a claim
+
 '/modebasic' Returns to normal claiming mode
 
 ## 🤝 Trust Levels
+
 Accessor - grants use of doors, buttons & levers
+
 Container - grants access to containers, crops, animals etc 
+
 Builder - grants ability to break and place blocks 
+
 Manager - grants access to all of above, and claim settings
 
 
