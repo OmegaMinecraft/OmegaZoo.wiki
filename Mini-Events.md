@@ -1,4 +1,4 @@
-# 🎉 Weekend Mini Events
+# 🎉 Mini Events
 
 Every Wednesday, Saturday and Sunday there are automatic Mini Events that pop up in chat every 30 minutes.
 
