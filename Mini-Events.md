@@ -19,4 +19,8 @@ The winner (the quickest to answer or complete the task) will receive money and 
 
 ## 👥 Player Requirement
 
-There must be at least 5 players online for the chat events to start.
+There must be at least 4 players online for the chat events to start.
+
+## Photo Fridays
+
+Recently added! Our new Photo Friday events, grab a spyglass and get ready to snap some photographs of the animals to win rewards!
