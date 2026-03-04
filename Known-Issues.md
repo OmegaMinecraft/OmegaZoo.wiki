@@ -85,26 +85,13 @@ We have identified the cause of occasional data loss when using nets to capture 
 This is due to a bug in the server software we are required to use.
 The developers have been notified, but there is currently no ETA for a fix.
 
-Until then, please take extra care when using nets.
+Until then, please take extra care when using nets. ## ⚠️ We recommend NOT to Use the Nets at all
 
-Recommended Temporary Workarounds
+Temporary Workarounds (not 100% they will stop the issue happening)
 
 ✔ Use Shift-Click: Shift-clicking when capturing or moving netted mobs appears to greatly reduce data loss.
 
-✔ Use Capture Cages (Recommended): Capture Cages will soon be available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
-
-## ⚠️ If You Choose to Use Nets
-
-To help staff restore your mob if data is lost:
-
-- Take a screenshot of the mob details shown when hovering over the net
-(e.g., variant, gender, etc.).
-
-- Keep the screenshot — staff will need it for verification.
-
-- Report the issue to staff.
-
-- Staff will collect the broken net and provide a replacement mob.
+✔ Use Capture Cages (Recommended): Capture Cages are available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
 
 We sincerely apologize for the inconvenience and appreciate your patience while we wait for the official fix.
 
