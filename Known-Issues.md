@@ -87,9 +87,9 @@ The developers have been notified, but there is currently no ETA for a fix.
 
 Until then, please take extra care when using nets. ## ⚠️ We recommend NOT to Use the Nets at all
 
-Temporary Workarounds (not 100% they will stop the issue happening)
+Temporary Workarounds
 
-✔ Use Shift-Click: Shift-clicking when capturing or moving netted mobs appears to greatly reduce data loss.
+✔ Use Shift-Click: Shift-clicking when capturing or moving netted mobs appears to greatly reduce data loss. (not 100% this will stop the issue happening)
 
 ✔ Use Capture Cages (Recommended): Capture Cages are available in the Server Item Shop, and we strongly recommend using these instead of nets for now.
 
