@@ -13,17 +13,8 @@ They work from preset rosters and do not take animal requests.
 ### Q: Will you be adding all the Zawa addons?
 
 A: We will make every effort to test and include official Zawa addons only. However, we cannot guarantee we will be able to add them.
-We will not consider third-party addons not supported by the Zawa Team.
-
-As of launch, the following addons had been updated to 1.20.1 and are included in our modpack:
-
-- OmegaZoo (our own addon)
-
-- Lil Critters
-
-- Essentials
-
-- Wonders of the World
+We will not consider third-party addons not supported by the Zawa Team. 
+As of now we are unable to add any new add-ons to the current season but will continue to update the ones we have as and when they are updated and look in include them in the next season.
 
 ### Q: Can you add other animal mods?
 
